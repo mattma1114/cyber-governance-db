@@ -1,0 +1,1634 @@
+{
+  "cases": {
+    "366": {
+      "filename": "中国自动驾驶出租车竞赛因安全问题暂停.docx",
+      "digest": "c68ea23d627187e830262e0c1ee9d92142737f312e86dc0f6dffea4ac5eb3c4b"
+    },
+    "367": {
+      "filename": "罗马尼亚ANSPDCP对布加勒斯特第一区市政当局进行罚款罚款.docx",
+      "digest": "4bc4e8fc2c3c0cb35e01d832050616a63b4ebe1e694c2b5a5319398418c7156d"
+    },
+    "368": {
+      "filename": "WhatsApp爱尔兰有限公司诉欧洲数据保护委员会案.docx",
+      "digest": "779e85c5b99035c3231d939eae3ea130d553b36389f8b7dbe1d5826650ae16e7"
+    },
+    "369": {
+      "filename": "欧盟委员会2026-1035号建议：建立全欧盟范围年龄验证技术的通用框架.docx",
+      "digest": "a4ddb8855a30eac0c59ca29465ec656ef96acf1cd84ab897b7a74cdb0dd45f62"
+    },
+    "370": {
+      "filename": "海伦娜世界纪事报有限责任公司诉谷歌有限责任公司案.docx",
+      "digest": "b9f07753787762369a12d5d54fad72724e58bedc949ae965d850b2f49935f6aa"
+    },
+    "371": {
+      "filename": "百度AI幻觉“律师被判刑”案二审判决.docx",
+      "digest": "c05bd9c329fc12055d05e0e04c21b557a7e1b88927478cb9848bd3eb12228126"
+    },
+    "372": {
+      "filename": "欧盟人工智能法案.docx",
+      "digest": "5730383a4e5ee2e4e795283011443c6b2fbcd834bb123aed4ebf59fe2930962b"
+    },
+    "373": {
+      "filename": "加州消费者隐私法案 (CCPA) .docx",
+      "digest": "8bc0986bc4eadf36072d56a40c11583cd170c2b470064ae9cc357abd77533896"
+    },
+    "374": {
+      "filename": "加州隐私权法案（CPRA）.docx",
+      "digest": "c207a2f793df321907db8ca5a40e527a7291ee76784b6679116ebc78b4528f98"
+    },
+    "375": {
+      "filename": "加州SB-362数据经纪人注册与可访问删除机制法案.docx",
+      "digest": "7a8fcd82b39a409b3b4472d1a9864d6247d5ce95408862e7e349ad44142623cc"
+    },
+    "376": {
+      "filename": "2019年国家安全与个人数据保护法案.docx",
+      "digest": "fe44ec0fc6d607d59e8a0d62ef483dcc4b57fcff37107e991efb0749f2e82143"
+    },
+    "377": {
+      "filename": "关于防范关注国家获取美国公民批量敏感个人数据和美国政府相关数据的总统行政命令（E014117）.docx",
+      "digest": "4a8ecac9c9dec9b968a2c165e35205cdea8cb2e377c09e7c87d78e893d88b570"
+    },
+    "378": {
+      "filename": "儿童在线隐私保护规则 (COPPA).docx",
+      "digest": "01556afdf033afa80672f242aa4b0ad110e13462a8133ccbb834f5e094c18ff8"
+    },
+    "379": {
+      "filename": "美国《儿童在线安全与隐私法案》（KOSPA）.docx",
+      "digest": "d18ccad0c0538027ed5e489932ab902a3c5827e155d2cff38383e8aede88046c"
+    },
+    "380": {
+      "filename": "美国《数据泄露报告要求》（Data Breach Reporting Requirements）.docx",
+      "digest": "61c5cd25256b14174c64176f419d8ca30fa8cd6449dc53dce726f77545741fae"
+    },
+    "381": {
+      "filename": "2020年美国政府人工智能法案.docx",
+      "digest": "609c63498608e9466ff15bb137cd78e02ad4f650f4849f23748de035d9f34b84"
+    },
+    "382": {
+      "filename": "维护美国在人工智能领域的领导地位行政命令（E013859）.docx",
+      "digest": "969436803d701bb969c06e93ca8fb3c925fca691dc2a9cd46ffe00926caaabea"
+    },
+    "383": {
+      "filename": "2020年美国国家人工智能倡议法案.docx",
+      "digest": "02a6ebc72bb262c95b702398fae0ae2aa24d7de7c2cc5e4d1abfc9dd60ed52d2"
+    },
+    "384": {
+      "filename": "2023年数据隐私法案 (H.R.1165).docx",
+      "digest": "959c86cde7232665df8972c9910ad3304e0a6224073f49fc53a35313918cde19"
+    },
+    "385": {
+      "filename": "美国四联邦机构发布关于自动化系统歧视和偏见的联合声明.docx",
+      "digest": "9159fb0b36917c4c8c6cac11882c1b8cb8e283d3970c435e7840f79e13756424"
+    },
+    "386": {
+      "filename": "人工智能治理和监督法案（S.1356）.docx",
+      "digest": "2d14a1108b1406cd4a970074da45a9670244e3b1c283e0d868235715eb517a52"
+    },
+    "387": {
+      "filename": "要求政治广告披露人工智能生成内容法案.docx",
+      "digest": "f61133fb59fdd19fd0f5ebafa5d1e73ecf93571eab80bd617c4148a6792e1ff5"
+    },
+    "388": {
+      "filename": "人工智能问责法案 (H.R.3369).docx",
+      "digest": "cb452c291db588ccbb106c3b3c283c67c93105b48363417192905830d1b1e873"
+    },
+    "389": {
+      "filename": "美国国家人工智能委员会法案.docx",
+      "digest": "fb524f49c53405c948e987547916945d0a91e4f3ebd73b1f6dac3c4cc1addfc3"
+    },
+    "390": {
+      "filename": "美国《AI LEAD法案》（S.2293）.docx",
+      "digest": "2d8144d4a28ff7e89c7fc0c8ac20fecb3773519425b6b6e1c8cb08ce3a8d379a"
+    },
+    "391": {
+      "filename": "人工智能与生物安全风险评估法案.docx",
+      "digest": "71a0ee4b47a40941981db3f49a05a46058d92624fa5bc35c563fef55c4b39d1f"
+    },
+    "392": {
+      "filename": "中华人民共和国网络安全法（2025年修正）.docx",
+      "digest": "ddcc0c5422d94a24d2f8c45db4f415414fd7f6b0a8ee9545b1b0845b72a5e4cb"
+    },
+    "393": {
+      "filename": "中华人民共和国个人信息保护法.docx",
+      "digest": "fdc0d6ce81a538f2fa25ee6196ccdd317ab3a07dea1e680bf5fe6f10c42da894"
+    },
+    "394": {
+      "filename": "中华人民共和国数据安全法.docx",
+      "digest": "71f3edf564f2cf8ce1577314c0e069765e21d395eea6597f6cabc4aaa4981a8f"
+    },
+    "395": {
+      "filename": "中华人民共和国电子商务法.docx",
+      "digest": "e2cbb3562a0e15af11a883461f4885c17b8fb915e1fd604019c92da7b6d7f66c"
+    },
+    "396": {
+      "filename": "网络数据安全管理条例.docx",
+      "digest": "bef8c1f7a356620c030f47ec9c62cbb2dc2527bf9520bff87ea70351f3e3db50"
+    },
+    "397": {
+      "filename": "未成年人网络保护条例.docx",
+      "digest": "1e29b4bd7fa72a65a5f3d14b9586c8260d5b96839cae1bc5711c8af3ec05ba4c"
+    },
+    "398": {
+      "filename": "关键信息基础设施安全保护条例.docx",
+      "digest": "ae73b92e1a196db1fac241c67ad1787bfbb9d552aa0fe36831d13faffafd03db"
+    },
+    "399": {
+      "filename": "国务院关于深入实施“人工智能+”行动的意见.docx",
+      "digest": "7326a09adef483dda391442e43ddb6b35125592825a723a930025ae51b9fc9cc"
+    },
+    "400": {
+      "filename": "人脸识别技术应用安全管理办法.docx",
+      "digest": "246ade031ad91a622f92b830cba7c03561f9e654a60eac3c04c1f95bf44e7319"
+    },
+    "401": {
+      "filename": "个人信息保护合规审计管理办法.docx",
+      "digest": "fd701016107d6e951d91165710c5f52a821bc71839ca2c83ceb854ff15ddea3f"
+    },
+    "402": {
+      "filename": "个人信息出境认证办法.docx",
+      "digest": "b62aa9602818023ea3c820b4db1ce0888e9918e22ae10ba3dd34a8211bd72aea"
+    },
+    "403": {
+      "filename": "人工智能拟人化互动服务管理暂行办法.docx",
+      "digest": "1a6520fae6ef0af3581915d20af5110a3b7e0b76c5bcc2226d0868753613d8fc"
+    },
+    "404": {
+      "filename": "爱尔兰DPC对TikTok向中国传输欧洲经济区用户数据案作出处罚.docx",
+      "digest": "91c3796ac7f774e550c3e9358dadbac7357dfe823e833022892d015103c40134"
+    },
+    "405": {
+      "filename": "爱尔兰数据保护委员会公布对Airbnb爱尔兰公司的调查决定.docx",
+      "digest": "2c9e36142a0b968dd8e86ab95743c535029cbe7b056b6ca65ea739ebbb0227d0"
+    },
+    "406": {
+      "filename": "TU和RE诉 Google LLC案.docx",
+      "digest": "16aea172f6b1a7b7d54ae8cbea653131eac0d6ac6f055948dc367f5d8cf0d36a"
+    },
+    "407": {
+      "filename": "施雷姆斯诉爱尔兰数据保护委员会案 (Schrems I).docx",
+      "digest": "e1f69dbcbdef1c33d8636ddb8a7a906446e9e438942cc9f1ee891c229f61d23b"
+    },
+    "408": {
+      "filename": "DPC诉Facebook爱尔兰有限公司与Schrems案（Schrems II）.docx",
+      "digest": "296a33142bc2ae1be3f96da182d482a5b519e99d1a0a8bd61d7d1cdd5471494c"
+    },
+    "409": {
+      "filename": "谷歌西班牙案.docx",
+      "digest": "6b456f848d8b5e4b0da7ab2d220051b840728e928de988d331945ee83f73d157"
+    },
+    "410": {
+      "filename": "Meta平台公司等诉德国联邦反垄断局案.docx",
+      "digest": "eda9c7f21f29ed0f99c1b2c3aa51ec491306d7a446931c4c4c6d055e03db5a66"
+    },
+    "411": {
+      "filename": "德国联邦消费者中心和消费者协会诉Planet49 GmbH案.docx",
+      "digest": "fd228e72654f3873564c1618d5d61aa1addb82039cddc725aad241fa6a4c19d9"
+    },
+    "412": {
+      "filename": "OQ诉黑森州案.docx",
+      "digest": "a156ad3682b3fa4b3fb531274c6450c988f6d54c0adc839c5d5b69562de79324"
+    },
+    "413": {
+      "filename": "美国FTC主席就Stripe“去银行化”行为致信警告.docx",
+      "digest": "e737d231e46681e64296147d2ecadaab1e58d66382c740ea01eda2e0930cf099"
+    },
+    "414": {
+      "filename": "英国Ofcom关于X平台承诺打击非法仇恨和恐怖内容的声明.docx",
+      "digest": "e1885e386ff1a434e671c5e1f007fc3b05e3815db3c44984e332e10ca5e031f2"
+    },
+    "415": {
+      "filename": "hiQ实验室公司诉领英案.docx",
+      "digest": "518ebd01e59e717254cd93b52d2f00df0c4f33db14cf61ed8d97206d648d4bff"
+    },
+    "416": {
+      "filename": "澳大利亚信息专员办公室公布对Property Lovers和fastproperty.ai的调查报告.docx",
+      "digest": "af320dfe47aa05fa04022614dc752e6d2d206aa98cfb7dd1223efc4b9c29561f"
+    },
+    "417": {
+      "filename": "英国CMA宣布对微软展开市场地位调查.docx",
+      "digest": "19933fb2d32f706865e713cef1c9c437171f66015a5ecaca9be666c5dd4b5af3"
+    },
+    "418": {
+      "filename": "英国Ofcom调查Fapello网站是否有效防止儿童接触色情内容.docx",
+      "digest": "fc9e3468775f4d6a132ea7f908d448cbe3785901e995e75f0df7d401180e3afe"
+    },
+    "419": {
+      "filename": "英国Ofcom对Xgroovy.com是否履行在线安全法儿童保护义务展开调查.docx",
+      "digest": "0b3e2e4f5784d1d34fa247016c80e05a70ef22145702111114e2962fa7ca475a"
+    },
+    "420": {
+      "filename": "美国等诉谷歌反垄断案（搜索垄断）.docx",
+      "digest": "1df7e9c624ac8e348ff8689767c7253b90af00c5e942c68f94ac5c3c33c94fe3"
+    },
+    "421": {
+      "filename": "韩国个人信息保护委员会对SK电讯个人信息泄露事件作出制裁决定.docx",
+      "digest": "72ca69deb412c0b330ddffbee7cd16dc52f7b917cb7b0fd6e0b540ec77db7366"
+    },
+    "422": {
+      "filename": "美国等诉谷歌有限责任公司案 (广告技术垄断).docx",
+      "digest": "7c432ddfef79806d890917070ec88358d8c7a82eda7ac4f234a1b74e32009ab9"
+    },
+    "423": {
+      "filename": "韩国个人信息保护委员会对超级应用等5家主要应用进行事前检查.docx",
+      "digest": "680a88764170f13fae6da07ed9667a71f3c3b9219e75e18946b5675ceac7d94c"
+    },
+    "424": {
+      "filename": "中国国家互联网信息办公室关于发布生成式人工智能服务已备案信息的公告（2026年3月至4月）.docx",
+      "digest": "212bf4a5b41002efc6070b2fefd7daa6f56b8f45138e737bc6fd37c040be4f69"
+    },
+    "425": {
+      "filename": "英国Ofcom对自杀讨论论坛违反在线安全法案的调查与处罚.docx",
+      "digest": "6143d2de8eb309ec769cd1698514635e7a6337ccffa33530247c6db745fa6d40"
+    },
+    "426": {
+      "filename": "冈萨雷斯诉谷歌有限责任公司案.docx",
+      "digest": "a46ca32a10565d51ed2c5498b26f237f667b08ac8d209b76bfe7a4fac5fde515"
+    },
+    "427": {
+      "filename": "推特诉Taamneh案.docx",
+      "digest": "cfa6003ffcf97b798420269eab0d591cf69f812731da3a8fd242d2eafe2880e2"
+    },
+    "428": {
+      "filename": "韩国个人信息保护委员会对LGU+和Kakao处以罚款.docx",
+      "digest": "b774a936fe29118f91c71da6fdf1968a19e89e09ca8973d45decd90b87eabe28"
+    },
+    "429": {
+      "filename": "穆迪诉NetChoice, LLC案.docx",
+      "digest": "f4cc12ffe7d2faa8ec9afb66812f60cee3b0224d78fd1d66dcde0e7f63ddcb5c"
+    },
+    "430": {
+      "filename": "TikTok公司诉加兰案.docx",
+      "digest": "b059cab016764db90ba8f37a0bcb28a817ffbfb7a2cc2ea2d65466555f0b18b5"
+    },
+    "431": {
+      "filename": "比利时数据保护局对三起GDPR违规案件处以罚款.docx",
+      "digest": "30556963664ddfc5e37f0f0083991247bd0e2ab2154df4dd21be8d51f0b00510"
+    },
+    "432": {
+      "filename": "Schrems诉Meta平台爱尔兰有限公司案.docx",
+      "digest": "096a70005b18af0a3efe16ba49a00d5f4b472f69612f80a5f55afe1c8a20fc5c"
+    },
+    "433": {
+      "filename": "Wohnen SE诉Staatsanwaltschaft Berlin案.docx",
+      "digest": "f4458fbf69a6f96cc078be2b68c3af7c780c6b364c533920da97929002f27b00"
+    },
+    "434": {
+      "filename": "Thomas Bindl诉欧盟委员会案.docx",
+      "digest": "4973f17f8e3325b0ca3841220c0afc9b98f541d9e0b4e49a23fb3b1892cd6489"
+    },
+    "435": {
+      "filename": "VB 诉保加利亚国家税务局案.docx",
+      "digest": "2d356a03822b586a8c087a24de80e1354c2eb431e492efe00f63aed7cb618f60"
+    },
+    "436": {
+      "filename": "Canva集团因未及时提交财务报告被罚款79.2万澳元.docx",
+      "digest": "35d0afaffe6846e8f66e02aacb6d4b37c8390ccf3c769efae90c110aebf9dc74"
+    },
+    "437": {
+      "filename": "Facebook Ireland Ltd等诉比利时数据保护局.docx",
+      "digest": "5cb029ff2e199ddb8700ae88888cf6d9ab2457f2d7feb58203dff2736cf96e49"
+    },
+    "438": {
+      "filename": "英国竞争与市场管理局对eBay-Depop合并案的调查.docx",
+      "digest": "9b9d031fc6d4e556ab3fc17fbe6801e6b2865c04ec4b1075dc15b69312f9a855"
+    },
+    "439": {
+      "filename": "英国FCA对万事达、PayPal和Visa涉嫌反竞争行为展开调查.docx",
+      "digest": "d1edfc4761855464b2f925af54fda7550cbc4a67207f68166befba99d8deee63"
+    },
+    "440": {
+      "filename": "Glawischnig-Piesczek 诉 Facebook Ireland 案.docx",
+      "digest": "63b1ec39b5ee8c0d1a27590546d18561725c0a137c24c4428074065c2562e4e4"
+    },
+    "441": {
+      "filename": "Frank Peterson诉Google LLC等和Elsevier Inc.诉Cyando AG.docx",
+      "digest": "2b928966648986c00e69a66ae1d86e595935ea90a91d1bd58cc582047ff09a8b"
+    },
+    "442": {
+      "filename": "波兰共和国诉欧洲议会和欧盟理事会案.docx",
+      "digest": "93405bd7962c511db90b4580011fce36a3a5aa5d8ca5d90777cf9fa0c314ec0c"
+    },
+    "443": {
+      "filename": "Google LLC 及Alphabet, Inc. 诉欧盟委员会案.docx",
+      "digest": "d4d8dc1b467d658b2bfd1b0d938a9842ae3d5b0b5768ee60818fb37b86e2612e"
+    },
+    "444": {
+      "filename": "加拿大隐私专员办公室等机构对OpenAI进行联合调查.docx",
+      "digest": "4bcb67e5efcebe76145849d9ac98cf3c53bc41edf814d619d124e53ca46a8fdb"
+    },
+    "445": {
+      "filename": "亚马逊欧盟公司诉欧盟委员会案.docx",
+      "digest": "f96e7daa878c7b8c7df5a4b611fd47c74381221e1ff38df223522ebdb74c7e40"
+    },
+    "446": {
+      "filename": "X诉Russmedia Digital SRL与Inform Media Press SRL案.docx",
+      "digest": "46d80dd6c987b071f3c68f5fee2ff98a9bf63e1f7a2e818432d45379ad68ed94"
+    },
+    "447": {
+      "filename": "中国国家互联网信息办公室关于发布第十七批深度合成服务算法备案信息的公告.docx",
+      "digest": "6443e8ff3930b68a5ef36c4901f882e13dff2d767b614c3b6dc292ff4830ccf1"
+    },
+    "448": {
+      "filename": "爱尔兰监管机构对Meta的Facebook和Instagram平台启动调查.docx",
+      "digest": "12503ffd82718448e07ae0e607d5a5587dbbb5b1dac576584b84f36b203b2014"
+    },
+    "449": {
+      "filename": "瑞士竞争委员会对搜索引擎广告展开调查.docx",
+      "digest": "3c5263b6e2ab5162d87993f09f6f4383c7e8d9083f1fcc3a12f537cb4b2ff645"
+    },
+    "450": {
+      "filename": "欧盟委员会就《数字市场法》向谷歌提出搜索数据共享措施相关要求.docx",
+      "digest": "25b618cecafc526c40585fd942e82900a54612938685804b7498eca6037a94e8"
+    },
+    "451": {
+      "filename": "爱尔兰数据保护委员会对SHEIN爱尔兰公司启动调查.docx",
+      "digest": "e86f835eaa85237c951fc4d32da8b3308caf15c93064ddfe29a2b6848f50f01f"
+    },
+    "452": {
+      "filename": "意大利通信管理局就谷歌AI服务向欧盟委员会发出警示.docx",
+      "digest": "0c0620e9814323b7178a7665fc7eb0dfa3b108d95f1b4c3fe7d71d9be2153080"
+    },
+    "453": {
+      "filename": "中国网信部门依法查处“剪映”App等生成合成内容标识违法问题.docx",
+      "digest": "1383022dacf0de44819ebd1a68fe6c133a0d805fb23940dc2e39ca8da35ed93d"
+    },
+    "454": {
+      "filename": "Temu因不公平商业行为向匈牙利消费者赔偿并支付罚款.docx",
+      "digest": "13cf679b33090b2d15025f5c56ab40311508f867896f5bfba5ea4a7c2c3519b6"
+    },
+    "455": {
+      "filename": "韩国公平贸易委员会责令七大开放市场平台改正不公平条款.docx",
+      "digest": "28b91ceb045a9c8785308c296d2224f83249cffffe30a6c30e9c295d8f9e7ec1"
+    },
+    "456": {
+      "filename": "中国外商投资安全审查工作机制办公室对外资收购Manus项目作出安全审查决定.docx",
+      "digest": "11f5e0f7d8c8f297de1f906afe53346685a8d8df83f7c7877cb7442921c08c78"
+    },
+    "457": {
+      "filename": "中国商务部回应Meta收购Manus调查.docx",
+      "digest": "dd5436b342074a28d895ed68d488d2601768269f3e14b768e5312cc286c0ccb2"
+    },
+    "458": {
+      "filename": "英国竞争与市场管理局对派拉蒙-华纳兄弟探索公司合并案的调查.docx",
+      "digest": "692d305f545e8beec011aa375b6eeb3537867443f047e65ddf3e4672e99e161f"
+    },
+    "459": {
+      "filename": "新加坡阻断六个冒充网站以防范恶意信息行为.docx",
+      "digest": "87d8290adc447ae13f56943192cbb8e2eb53f16c16bfdfb24d9dbf7d50b8a6b6"
+    },
+    "460": {
+      "filename": "英国公布了谷歌在移动平台议题下的相关承诺.docx",
+      "digest": "15e390870bc475fd22e4647678d25b8ecd985353f7240f82f3aa39964ba5e17d"
+    },
+    "461": {
+      "filename": "英国CMA要求苹果和谷歌承诺改善应用商店公平性及iOS互操作性.docx",
+      "digest": "6f5715c995a42eab86947ae607c1ca72fe2af3c30b648e17bfb3bd9a5d931b26"
+    },
+    "462": {
+      "filename": "英国竞争与市场管理局接受了苹果公司在应用分发以及功能互操作性方面的最终承诺.docx",
+      "digest": "8f00d93b8d4b408bbd11a710196a89da9f84f8f5f8a188b0f3391bbf7a05c893"
+    },
+    "463": {
+      "filename": "美国德克萨斯州总检察长对Spotify等主要音乐流媒体平台发起调查.docx",
+      "digest": "77abef5d1acc846d894bf4b0178d571eac28d46e0147fd900766de1131b153d8"
+    },
+    "464": {
+      "filename": "意大利对Booking.com涉嫌不公平商业行为启动调查.docx",
+      "digest": "f83bbee2983468945a411b1ce0d555e6cf10d99426f78d5f185977916f0c66cb"
+    },
+    "465": {
+      "filename": "郭兵诉杭州野生动物世界 “人脸识别第一案” .docx",
+      "digest": "b94cf5af422c453e9aaf74a5695dc42cfd9e2a72e9910aeccedd0a102011053c"
+    },
+    "466": {
+      "filename": "澳大利亚eSafety委员会要求Roblox等游戏巨头说明如何防范网络诱骗和激进化.docx",
+      "digest": "7c3836f4097e7bb8d6016463e032cb822386578f85a082df327516821f76f5ef"
+    },
+    "467": {
+      "filename": "指导性案例265号：罗某诉某科技有限公司隐私权、个人信息保护纠纷案.docx",
+      "digest": "e8a4e56dd34517ad4f9b1cf6e4e0f8aa1b7bee8859cbe53e51d127034c92d5b6"
+    },
+    "468": {
+      "filename": "意大利竞争与市场管理局：Scaleup公司就AI聊天机器人信息披露不足进行了承诺.docx",
+      "digest": "43e57d34e11f4763d52a7dd06a4b2ff757b3cbf457ead436afc06acafbc4f803"
+    },
+    "469": {
+      "filename": "美国佛罗里达州总检察长对OpenAI及ChatGPT启动刑事调查.docx",
+      "digest": "7b562281f5bfe502df6ed06d8b80a5eae7a321d7ddad83edd0683f871c4bc93e"
+    },
+    "470": {
+      "filename": "指导性案例262号：某科技有限公司诉某文化传媒有限公司不正当竞争纠纷案.docx",
+      "digest": "2cb7d9415f47c130685f42b325a51be558efea84cb16f7b6854f7a3ee99555a8"
+    },
+    "471": {
+      "filename": "英国Ofcom对Teen-Chat的在线安全法合规性进行调查.docx",
+      "digest": "15ba8e23a391c7125904689b3113794b891041ee702741682e3e734113c4bf49"
+    },
+    "472": {
+      "filename": "指导性案例263号：某网络信息技术有限公司诉某信息科技有限公司不正当竞争纠纷案.docx",
+      "digest": "627ab8a7d03323da8743639f77ef5d7565f82d9d1b2198cd0bab54c868bfbde9"
+    },
+    "473": {
+      "filename": "指导性案例264号：某钢铁有限公司诉某电子商务股份有限公司侵权责任纠纷案.docx",
+      "digest": "cfd3061985422b3a9dda0fb632d8364e574abfb6c9fc4806facc141370e54fee"
+    },
+    "474": {
+      "filename": "英国Ofcom对Chat-Avenue平台违反《在线安全法》保护儿童和打击非法内容义务的调查.docx",
+      "digest": "a37bfdeffa2246887e83eaf0f48c48054223221aecf8f7752b0f1f0ab98170ff"
+    },
+    "475": {
+      "filename": "欧盟通用数据保护条例 (GDPR).docx",
+      "digest": "13095412646bd28005008e229180607a5d4907a518d1d91b21d20747b77bda7b"
+    },
+    "476": {
+      "filename": "法国金融市场管理局与审慎监管与决议局警告公众防范未经授权的外汇及加密资产衍生品投资风险.docx",
+      "digest": "559655d3a4fe2ceb965e1d98e9c9a4935392a170c837bd99a8185333e89ecd88"
+    },
+    "477": {
+      "filename": "英国Ofcom对Yolobit服务商进行在线安全合规性调查并结案.docx",
+      "digest": "82b82677626a8bc548ad16dd9ddaff01a0dacad4dddb0fb6b7d9cddd78d61bd8"
+    },
+    "478": {
+      "filename": "英国Ofcom对4chan违反《在线安全法》义务的调查及处罚.docx",
+      "digest": "371e75d5a7038c8fdbcf9697487909269d0c86a3d944e1a6bc3bff17f65a639e"
+    },
+    "479": {
+      "filename": "中国市场监管总局办公厅关于印发《互联网广告市场秩序整治重点任务》的通知.docx",
+      "digest": "fcd6eb8ef7dc5716ff6401362bd5dba4c6414d9fe6b44145e794168fca6ba535"
+    },
+    "480": {
+      "filename": "意大利数据保护局对Poste Italiane和PostePay应用程序数据处理的处罚决定.docx",
+      "digest": "d350a094f6e38697a3aa0a943ae5f79e1eec9b31979a86f21adc6d94e8070c68"
+    },
+    "481": {
+      "filename": "中国市场监管总局依法处罚拼多多、美团等7家电商平台“幽灵外卖”行为.docx",
+      "digest": "7366f3412fa30ee2a860c7f72823a16be8abf7dd16dd72f9761b0073e52cd8a6"
+    },
+    "482": {
+      "filename": "IBM因涉嫌歧视性招聘与美国司法部达成和解.docx",
+      "digest": "389c7667c630ee8ba4dd91d7e40e66c3850e49e2bfee5148719f0bc84cae010d"
+    },
+    "483": {
+      "filename": "Reddit因儿童隐私保护不力被英国ICO处以1447万英镑罚款.docx",
+      "digest": "f8edd7e94b94fcea30bf0a8dc818d608e0d21b41fadcec44fd401ba84ea15582"
+    },
+    "484": {
+      "filename": "英国Ofcom敦促平台优先考虑“安全设计”.docx",
+      "digest": "f8552117f9a9d9f4405965cd68a72c4e4961d30ab4294ee2b683e2f4cd91d50e"
+    },
+    "485": {
+      "filename": "庞理鹏诉中国东方航空股份有限公司、北京趣拿信息技术有限公司隐私权纠纷案.docx",
+      "digest": "5f7e2179659b522ed9a306e3fa6651f0c7e900c0e101702e7eb1f43d4ce47934"
+    },
+    "486": {
+      "filename": "李某某诉刘某某侵害作品署名权和信息网络传播权纠纷案.docx",
+      "digest": "b0d81201fc11ff7cd3f99969adf5d1f4c3f7c03015aa2201f1175c47e53f8cab"
+    },
+    "487": {
+      "filename": "殷某桢诉北京某智能科技公司等人格权纠纷案.docx",
+      "digest": "7f697dcbff73b23336e9472783266bacc15f48e3069de0d3eb77069634de99f1"
+    },
+    "488": {
+      "filename": "王某诉某科技公司AI绘图著作权侵权案.docx",
+      "digest": "bb68ae83bb658cb74b938526807ba2e0a219bb428a84ce5a024112b36d9195c0"
+    },
+    "489": {
+      "filename": "北京菲林律师事务所诉百度网讯科技公司著作权侵权案.docx",
+      "digest": "2c77f21ad8eec4b9367fd8b12ab14544e85a6e14ad47ba54e647abef9c66e6c7"
+    },
+    "490": {
+      "filename": "《博物馆里的中国通史》著作权纠纷案.docx",
+      "digest": "8534a54dec5716ceb3b8aa6fa87a127e24ec6fd2fbe08b31cf38f6340fa4b9b4"
+    },
+    "491": {
+      "filename": "京东诉阿里“二选一”案.docx",
+      "digest": "2268915e2b55d63815feb020dfbb11ecdccc6bf53c856bbad54845bdac269940"
+    },
+    "492": {
+      "filename": "北京微某网络有限公司诉上海帆某网络科技有限公司、许某晴不正当竞争纠纷一审判决书.docx",
+      "digest": "564d2fe6ed2d42c35b47ec60646e90545115ac1e2261462ac3f6b032c87cd627"
+    },
+    "493": {
+      "filename": "“变身漫画特效”不正当竞争纠纷案.docx",
+      "digest": "25240c2f75b807649ac92980df95c6e7cf94f114f7617842a6f6328571e841d9"
+    },
+    "494": {
+      "filename": "福州市某品电子商务有限公司、姚某渊等人侵犯著作权案.docx",
+      "digest": "434be88b30828f4ebe581ff549430e0f8af11ff739e59a52f35acbdf8394bd12"
+    },
+    "495": {
+      "filename": "深圳市腾讯计算机系统有限公司诉上海盈讯科技有限公司著作权权属、侵权及不正当竞争纠纷案.docx",
+      "digest": "12f6b197223b60fa93f323791fd54f16a8743139b9d28b99099ce46fcadf1406"
+    },
+    "496": {
+      "filename": "何某诉北京百度网讯科技有限公司、北京小度互娱科技有限公司侵害作品信息网络传播权纠纷案.docx",
+      "digest": "d34033257ecbe23168a19c874dba6c058ac9161cd2c980b0f6bef7756e7408b7"
+    },
+    "497": {
+      "filename": "行某信息科技（上海）有限公司与合肥名某信息技术有限公司等著作权侵权及不正当竞争纠纷案.docx",
+      "digest": "62841da9a44e07f511ec1f9a1a9e717f34183412441d40192980d118efc818ec"
+    },
+    "498": {
+      "filename": "检察院诉虞某龙AI换脸民事公益诉讼案.docx",
+      "digest": "f9f5bd725e7fe35ba540252dc2a08ce38d1b331a3ee17ff8e7e893a71423785d"
+    },
+    "499": {
+      "filename": "陈某与上海易某网络科技有限公司侵害作品信息网络传播权纠纷.docx",
+      "digest": "a523e44b9b233ac678a1fef87df8eabb3eadb4ea5d55432aa251fd7ac358aae2"
+    },
+    "500": {
+      "filename": "唐某某诉某科技有限公司网络服务合同纠纷案.docx",
+      "digest": "f3de7ea00f607b97af88edee1232d5cfec9a0ae95fe221cb7402dbdc5e586ccf"
+    },
+    "501": {
+      "filename": "程某诉孙某网络侵权责任纠纷案.docx",
+      "digest": "4009c82e5657b1b7c0246412aa177654d16e582fb69ca46519af4a52b6bd29ba"
+    },
+    "502": {
+      "filename": "廖某诉某科技文化有限公司网络侵权责任纠纷案.docx",
+      "digest": "c9ea2ba375c1380eb41b26146ed75531086d11574d032284b67770d644c0563e"
+    },
+    "503": {
+      "filename": "涉人工智能生成图片著作权侵权纠纷案.docx",
+      "digest": "66e2c54b4398b6a4f00fefacbcb12d61bf59dbcca5bc15f646decf6ec285b711"
+    },
+    "504": {
+      "filename": "杭州互联网法院涉“虚拟数字人”侵权案.docx",
+      "digest": "fce999b9d79f2195e1766131067b3fe1ae2cc1c796fbeeea6ba5112e9af68290"
+    },
+    "505": {
+      "filename": "李某诉某公司侵害名誉权纠纷案.docx",
+      "digest": "542efe366101e582ba863a3afb111be437dd6e03e4fd37a085dd8b892f587a1e"
+    },
+    "506": {
+      "filename": "欧盟数字服务法案 (DSA).docx",
+      "digest": "f0c6ca98f02b6e1f84b4ec6afb79ebcc4981abb3e0d5a84bc21e99172bebabac"
+    },
+    "507": {
+      "filename": "欧盟数字市场法案 (DMA).docx",
+      "digest": "c03e974cab7e30632c2f3e60ca40a908b5d8593e3ed080a4609044dce20cb028"
+    },
+    "508": {
+      "filename": "欧盟数据治理法案（DGA）.docx",
+      "digest": "b53f04272529ab4e92e3e606db785c0406e12c50dd23d41f252a4cc6eb88612b"
+    },
+    "509": {
+      "filename": "欧盟数据法案（Data Act）.docx",
+      "digest": "f038a649b4b7743545e82e4e04a84ca4da0e2d9c56633eca6f7b6b2daa783bc8"
+    },
+    "510": {
+      "filename": "欧盟网络安全法案 (Cybersecurity Act).docx",
+      "digest": "ea0048c28cedf4e0f8d04ecf1f84b44935612b20dff54704101aef1e9cbb0536"
+    },
+    "511": {
+      "filename": "欧盟缺陷产品责任指令 (EU) 2024-2853.docx",
+      "digest": "62e782dd6086c2e206d59dab0eac450b4513ef320a313f16d686a4967ec5c405"
+    },
+    "512": {
+      "filename": "澳大利亚eSafety警告Facebook、Instagram等社交媒体注意平台内存在的合规问题.docx",
+      "digest": "12f0bc27f7464f2915396d9151ffe599c9cdca7ceaa0cdc6ff5d20aef0187656"
+    },
+    "513": {
+      "filename": "“暗刷流量”常某某与许某、第三人马某某网络服务合同纠纷案.docx",
+      "digest": "5ee8197b851b7b418979d568880f5d44b4f3cb814e4b342486808d4bfe4a1136"
+    },
+    "514": {
+      "filename": "FTC主席致PayPal关于“去银行化”行为的警告信.docx",
+      "digest": "c996e6032ba11adeb87eefa4150419ca6c7a4f0650957a72859746bd4c7a7271"
+    },
+    "515": {
+      "filename": "黄某诉腾讯科技等隐私权、个人信息保护纠纷案.docx",
+      "digest": "4a4eb2f65bfd9a4700d96d38f0e122378c1d70b99c31a9b3c865a33d6abfd497"
+    },
+    "516": {
+      "filename": "孙某某与北京某网讯公司、第三人北京某互联网公司人格权纠纷案.docx",
+      "digest": "aa9427773e83ca8c1f9f55c23399b63393af092d7d6d5e68b7a1ce8aa8f4aecc"
+    },
+    "517": {
+      "filename": "欧盟机构个人数据保护及自由流动条例.docx",
+      "digest": "3ec300de6776d9eb2d0a7cd6d372f5e8f82e62996b825b6403a6aa7a38d1c825"
+    },
+    "518": {
+      "filename": "张某与北京某信息服务公司个人信息保护纠纷案.docx",
+      "digest": "8f9497c1979126b1a2137f2bc2a901d8361c903c69ea53a35834fae7af17566b"
+    },
+    "519": {
+      "filename": "PhotobookShop因虚假网红评论被澳大利亚罚款.docx",
+      "digest": "a47e3aafb51b0fd3bb33c84182790249fb4f54e2517596e600f055c3aaa663d2"
+    },
+    "520": {
+      "filename": "ALLWYN放弃收购Novibet的独家控制权.docx",
+      "digest": "2493b16e231c517ef3170910d5857357109a6f9acc23c3ed24a7bb9efb719399"
+    },
+    "521": {
+      "filename": "郭某等与深圳某科技公司等个人信息保护纠纷案.docx",
+      "digest": "26421e578942b5235d4614ded41556a4f537533b20c2106b74db3fc009cb92f0"
+    },
+    "522": {
+      "filename": "澳大利亚eSafety公布对Chai Research等四家AI伴侣服务提供商的应用安全调查结果.docx",
+      "digest": "ee4e335af76c0446c8d666d08299f1f9574be190f54a679f4544c58633b337d3"
+    },
+    "523": {
+      "filename": "吕某与北京某信息技术有限公司个人信息保护纠纷案.docx",
+      "digest": "226af3549f63af198d065742bd10ac01998dd576cfe19e3ac6c931b28e1fdd67"
+    },
+    "524": {
+      "filename": "泰国证监会指控Bitazza Global、Bitazza及其高管未经许可经营数字资产交易中心，并警.docx",
+      "digest": "c14082c4c64ec13a7924ad6559b3d34c11c0cfd4c8a5a7fe456a4739be9ec7d4"
+    },
+    "525": {
+      "filename": "德国联邦卡特尔局批准Adobe收购Semrush.docx",
+      "digest": "daef502310f45852810024fc592701841400b5af1f7728b659a5f7e78101e0bf"
+    },
+    "526": {
+      "filename": "欧盟电子隐私指令 (2002-58-EC).docx",
+      "digest": "db23bc94e74322de88b9c07f44eb105039821ef87ad31aceb49e3a28b324d7be"
+    },
+    "527": {
+      "filename": "英国竞争与市场管理局对Adobe违反消费者保护的行为开展调查.docx",
+      "digest": "6c81f37722d7bfb1bd03e2b561be113c1e9afee68bd21f87eb8879ba55f7e903"
+    },
+    "528": {
+      "filename": "欧洲EDPB 启动 2026 年协调执法行动：重点关注透明度与信息义务.docx",
+      "digest": "4724ea06a12a8e799eaa41b886e0cea75bff1e4535a2a4bdfe7374f3539c7ce8"
+    },
+    "529": {
+      "filename": "Trustpilot因不当商业行为被意大利罚款400万欧元.docx",
+      "digest": "122e6f2aad20d6ec5a2645164b72a34cc14c1e54af95d5578689718f1efef018"
+    },
+    "530": {
+      "filename": "陈某诉北京某科技公司网络服务合同纠纷案.docx",
+      "digest": "50cca34567983fdb189935f9e7053362f7e21b4b286386198a2ace00d6c71c64"
+    },
+    "531": {
+      "filename": "X平台将印尼用户年龄限制上调至16岁以遵守儿童保护法规.docx",
+      "digest": "84374d3997f45eae6b4db4610117e1ec7fce980e376d1ba0b6701fa8196c8a4e"
+    },
+    "532": {
+      "filename": "郑某某诉北京某科技公司网络服务合同纠纷案.docx",
+      "digest": "1c40e9685b0d878bb5a762522d6de834d1ee972020f93832efdd66600b8fb029"
+    },
+    "533": {
+      "filename": "中国市场监管总局2025年广告监管工作综述.docx",
+      "digest": "e72b5a25aafbd1429e7094d4bda05962c0ecda7dbf053791710a13840a9ae8d8"
+    },
+    "534": {
+      "filename": "英国通信管理局要求Facebook、Instagram等科技公司必须有效执行最低年龄限制.docx",
+      "digest": "1d9bf5b5c52e0fd5d782225d6b23b1ff3139c943d1def66a0e8322d187d239f3"
+    },
+    "535": {
+      "filename": "李某某诉某文化传媒有限公司网络侵权责任纠纷案.docx",
+      "digest": "8417624da5563d15f56882fcb10ede42cf4f8f6e90d465bedf50b8bd28bf87b3"
+    },
+    "536": {
+      "filename": "英国ICO致信科技公司：加强年龄验证以保护儿童数据.docx",
+      "digest": "6decb39ebc3ff5d8f7cd703849421133d559572042a56dc8412eeba9508c5665"
+    },
+    "537": {
+      "filename": "卢森堡数据保护委员会对亚马逊欧洲核心公司处以巨额罚款.docx",
+      "digest": "4bc301912bfd94cbb5091c606898b974c381a9a1c29ef33ebdba546fac69cf42"
+    },
+    "538": {
+      "filename": "马来西亚通讯及多媒体委员会就Threads和Facebook侮辱宗教事件展开调查.docx",
+      "digest": "92309e5fabdddd212d4a4481156ff6fdc38b6d92b70f8b555508893926dd3769"
+    },
+    "539": {
+      "filename": "巴西司法部要求TikTok提供有关厌女内容趋势的相关信息.docx",
+      "digest": "1035866ed5dd2414275cbd956dcfd4d1c9158b05c83eff79b5b440931dff3914"
+    },
+    "540": {
+      "filename": "西班牙数据保护局对YOTI数字身份解决方案的调查决议.docx",
+      "digest": "ae0c51f4deb9daa43f90a65060a91a27800cb72918dd75da67ab2a5038d3b223"
+    },
+    "541": {
+      "filename": "意大利通信管理局就盗版网站域名变更行为发布禁令.docx",
+      "digest": "1dbfabc7fb12d580ecc5237a1f8d021bbdc69d1cb3d35e466c38a9360020d9d6"
+    },
+    "542": {
+      "filename": "新加坡内政部根据《在线刑事危害法》发布禁用指令处理违背宗教和谐的社交媒体作品.docx",
+      "digest": "1693139624394174355d095c7bee854786f779f23ff33a3b540abd538746a561"
+    },
+    "543": {
+      "filename": "菲律宾国家儿童照护局呼吁全面禁止涉及儿童贩卖的Facebook群组.docx",
+      "digest": "a3422743117bb1c3f230265207a59f4e790770423537b10e8095e57f8db2d0a7"
+    },
+    "544": {
+      "filename": "英国Ofcom对两家图片板服务商未遵守《在线安全法》义务展开调查.docx",
+      "digest": "973e7ebda5e617d08f0623850559120930cab1cab12a1138baa1e1b16dfb5baa"
+    },
+    "545": {
+      "filename": "澳大利亚隐私专员就行政复审法庭Bunnings案裁决发表声明.docx",
+      "digest": "37fcd894bea0795913bb6e455699b9b1dc3ce38cb8435d981b8c390c95336a0e"
+    },
+    "546": {
+      "filename": "菲律宾国家反儿童贩运委员会要求Meta删除涉儿童贩运群组.docx",
+      "digest": "daa1d2eb329d3f0c4f39f1b5667dda15a9b6c50d0e177643c2cf5d36e52e4205"
+    },
+    "547": {
+      "filename": "菲律宾政府打击非法在线赌博并起诉推广者.docx",
+      "digest": "6d2c3802c82f4656597847180f5426665290ce7326ce8aa7556a092891dc7da1"
+    },
+    "548": {
+      "filename": "印尼通信与数字部突击检查Meta办公室，警告其内容治理不力.docx",
+      "digest": "50c8a35fc50d36311599ea8fa1d61ee352069d81600669886646d7251071d92e"
+    },
+    "549": {
+      "filename": "CNIL对KASPR公司合规情况的审议决定（SAN-2026-004）.docx",
+      "digest": "ad588fb96a2c708f983f80ae6881770edaa22fa4c7d4bd99334c70661c15104d"
+    },
+    "550": {
+      "filename": "马来西亚发布社交媒体平台响应政府移除网络内容要求的合规报告.docx",
+      "digest": "9d922e1c564190029216641d1206066de81d8076c45d7497354f82ba52f15ae3"
+    },
+    "551": {
+      "filename": "比利时竞争管理局对谷歌在线广告业务启动调查.docx",
+      "digest": "786f9d8e61d9263afb144a3fbca92817248a4b79dda2b636330fa3e2e2f176bd"
+    },
+    "552": {
+      "filename": "韩国公平贸易委员会对谷歌滥用安卓市场支配地位案作出裁决.docx",
+      "digest": "3e9bcd37ff2305a00045c34878ea1a996dd0e78a76d18450bfa03d9e51538b62"
+    },
+    "553": {
+      "filename": "德国联邦卡特尔局接受了Check24作出的承诺，以解决其供应合同中价格平价条款引发的竞争担忧.docx",
+      "digest": "9d043ea1f50fcef1aec376cafe01a0bb6ac7f91b282571bda322b92aa65fe527"
+    },
+    "554": {
+      "filename": "意大利数据保护局对亚马逊意大利物流公司处理员工数据案的裁决.docx",
+      "digest": "8aa6d1c39b7d12848f5dca0678cef024b7022d66e5def4438ce13d6b47d9a842"
+    },
+    "555": {
+      "filename": "英国Ofcom对8579 LLC违反《在线安全法》儿童色情内容年龄验证及信息提供义务的调查.docx",
+      "digest": "2ee5a8e6fd4472ee103fa826ed0594e95d208da66c5b8c6427966ea7698b389f"
+    },
+    "556": {
+      "filename": "土耳其数据保护局对TikTok、Instagram等社交媒体平台的儿童数据保护情况启动调查.docx",
+      "digest": "67b01b47cb725310d6335176d0abe119cd8358548c243329ced9bf2a628460e2"
+    },
+    "557": {
+      "filename": "尼日利亚数据保护委员会就遵守《2023年数据保护法》的情况发布合规通知.docx",
+      "digest": "7fa13e94f17da0bae18f59894aa58919d979960172b442f8c04a9f023f45f809"
+    },
+    "558": {
+      "filename": "波兰DPA对格洛沃（Glovo）公司过度收集用户身份证明信息的行为处以罚款并责令整改.docx",
+      "digest": "360681ec931f036c522bfe5b00687929cc236f630aa8b786fecbdd068aeb24db"
+    },
+    "559": {
+      "filename": "意大利竞争和市场管理局（AGCM）对Mistral AI SAS公司未充分告知用户AI模型可能产生幻.docx",
+      "digest": "25756c1ba662715d4570a1c47a8419c399fc732dfec1ffe074ff337d6d832175"
+    },
+    "560": {
+      "filename": "东部和南部非洲共同市场COMESA竞争委员会对Meta滥用市场支配地位启动调查.docx",
+      "digest": "b40edf9773e92af6b7f51ec9c4c89368d51169381d998b9cd6f1ff1306e8242b"
+    },
+    "561": {
+      "filename": "西班牙政府要求检察官调查社交媒体上儿童色情和虐待未成年人现象.docx",
+      "digest": "fa2bd8f7231504b7053211452e3b3571c25ac135ac84acd3ef971b5c09054d11"
+    },
+    "562": {
+      "filename": "爱尔兰数据保护委员会对X（XIUC）启动调查.docx",
+      "digest": "0770794d8a114ca37795f037fcae60cb146d91673bd9984373c378799e91a324"
+    },
+    "563": {
+      "filename": "泰国证交会批准ERX（KuCoin泰国）资本维持缺陷整改期限延期.docx",
+      "digest": "14260bc5d540e87caa35b43beec004c68bf83e93628380522e60b1c415da0bcc"
+    },
+    "564": {
+      "filename": "西班牙AEPD就Worldcoin项目重启发出警告.docx",
+      "digest": "a2ebf41acb116a1493038d75553f17bda011a8675c78174c67745e8883f536c1"
+    },
+    "565": {
+      "filename": "中国金融监管总局等三部门约谈携程、高德等出行平台企业.docx",
+      "digest": "7c6a141227537932f33efa85065641472830450f26691a0148e83ea08709f12c"
+    },
+    "566": {
+      "filename": "欧盟就中国高科技领域版税纠纷向WTO申请设立专家组.docx",
+      "digest": "3ba87143ac56114b81673ad50e6586851eade1ef1dcc82fe5874f2a001a66718"
+    },
+    "567": {
+      "filename": "英国Ofcom对Nippybox提供商涉嫌违反在线安全法义务的调查.docx",
+      "digest": "7b0ca67458a951b993424d6026b96073da9dfd72dd238f39e097a0f8b29933c8"
+    },
+    "568": {
+      "filename": "路易威登、迪奥、蒂芙尼等奢侈品牌因个人信息泄露被韩国处以360亿韩元罚款.docx",
+      "digest": "d915ef23c0bbc634a794c74ec4b54fc95309cc13251d416b64f391178b92b06d"
+    },
+    "569": {
+      "filename": "韩国通信委员会针对Instagram涉嫌不合理账号封禁及未提供支持服务的问题启动事实调查.docx",
+      "digest": "a7ffa2290d023de1a3b41206d5999d55f2cfed25ba2e8155e602dbf22ab9fa85"
+    },
+    "570": {
+      "filename": "波兰反垄断局指控Meta未能提供有效消费者联系渠道.docx",
+      "digest": "b0f5fe4d362bb9d5bd3f07b0e448e41fe74190451e93bb8f65453cb586cb031e"
+    },
+    "571": {
+      "filename": "土耳其KVKK关于Grok人工智能助手的公众声明.docx",
+      "digest": "be85405fb5e9e48cb02a0043e7fc4fbcb9d1d5397abe5f4ca874f88822ebd2f7"
+    },
+    "572": {
+      "filename": "土耳其KVKK关于Google Assistant的公众公告.docx",
+      "digest": "7d15c542374f3e45f48c6ed66614eaac9896c75d7aff7642826f3cedb0c62390"
+    },
+    "573": {
+      "filename": "巴西ANPD、MPF和Senacon要求X立即纠正Grok中的漏洞.docx",
+      "digest": "140f099a492f0340842d5ab6e491f4f2dcc149b6c810a7ddb761949c9cabae80"
+    },
+    "574": {
+      "filename": "英国Ofcom对Kick Online公司未能有效阻止儿童接触色情内容及未回应信息请求的调查与处罚.docx",
+      "digest": "d3ec5f50f568878c1908f2f7c6f812ea84f27baa34dd3d10ea54673c21122275"
+    },
+    "575": {
+      "filename": "瑞士联邦数据保护与信息专员停止了对Digitec Galaxus网站个性化设置及营销数据处理的调查.docx",
+      "digest": "e07f25670b9762db0648013d4354870e1a8f3cf54a311ed0d2d15c75808801a1"
+    },
+    "576": {
+      "filename": "Meta因未充分回应信息请求被意大利通信管理局罚款.docx",
+      "digest": "dad4a51e98cf0c2efadda95be816a89a39496bac6d7b3dfcc495e9fafe80594d"
+    },
+    "577": {
+      "filename": "新加坡最大规模多机构网络行动拟应对UNC3886高级持续性威胁.docx",
+      "digest": "fe21382aa2294fc85e7864e0429f63ccf5a0ef9eacdf1a87ba7cb4b4df558508"
+    },
+    "578": {
+      "filename": "美国FTC提醒数据经纪人遵守PADFAA义务.docx",
+      "digest": "b8cd5ac0fbef09f917b5931c27c48baa80663f703706a060cc0c66696f08cac4"
+    },
+    "579": {
+      "filename": "马来西亚通讯部：成功下架1,493项涉及宗教、王室和种族（3R）敏感内容的帖子.docx",
+      "digest": "610043dfeee0ee2690ae4b7e056d3e638d6d6aabf2916438f68f4b9e4996b2eb"
+    },
+    "580": {
+      "filename": "中国市场监管总局公布一批知识产权执法典型案例.docx",
+      "digest": "ec5d0a097c597181df88a90364722cd92ade718640a575c7a082865c16d8538b"
+    },
+    "581": {
+      "filename": "中国市场监管总局公布五起人工智能领域不正当竞争典型案例.docx",
+      "digest": "722a2802a0bd2abe3a856dc6319049437181d03491872a0f0a4bb46561151551"
+    },
+    "582": {
+      "filename": "中国五部门联合发布风险提示：警惕不法“代理维权”短视频及直播陷阱.docx",
+      "digest": "c5df470bb2e27a4e71e33ab628a5cf862cf13cc41bfa9c34036d252fad4fd85b"
+    },
+    "583": {
+      "filename": "中央网信办会同国家医保局深入整治涉药品、医用耗材集采网上虚假不实信息.docx",
+      "digest": "9ce1c75e2ac0de33bfb2090e56b866aa0ce430fcde190caa50c5c365da5f4706"
+    },
+    "584": {
+      "filename": "欧盟委员会收到苹果公司根据《数字市场法案》提交的通知.docx",
+      "digest": "b7291c7a81c9f8da4348919f88f9370ad85dc80289b0f73dd01e683961390d60"
+    },
+    "585": {
+      "filename": "快手平台因传播色情低俗内容被重罚1.191亿元.docx",
+      "digest": "f8bdbe9ee7915eedaf40ea4e5adb1693c99e23f4b90e90167e51da1758202802"
+    },
+    "586": {
+      "filename": "澳大利亚eSafety报告：微软等科技巨头在检测和预防网络儿童性剥削和虐待（CSEA）方面仍存在关键.docx",
+      "digest": "f49052ef184f49faa277e05e8d87fa63c60e203754b63eb40898f0f0e536ba0c"
+    },
+    "587": {
+      "filename": "德国联邦卡特尔局禁止亚马逊实施价格控制机制并责令其上缴5900万欧元不当得利.docx",
+      "digest": "4ee028b5274ecf22d803c533f1798d126c5b6e1f509f76f1c814b1dcf97ed91c"
+    },
+    "588": {
+      "filename": "英国ICO对Grok AI系统启动调查.docx",
+      "digest": "38ceae6b78e31a58beb9c74ce024e3819dc91e123888c92173a2bc13a0a1ac89"
+    },
+    "589": {
+      "filename": "新加坡PDPC加强对滥用NRIC号码的执法并发布新指南.docx",
+      "digest": "f32a1bae4fc7ccd00fdb744efb0cd1fa21d0aa90c6020b181db9d474533ed087"
+    },
+    "590": {
+      "filename": "印尼通讯部有条件恢复Grok访问并严格监督X公司合规.docx",
+      "digest": "449580472ad5ba231854ca07ccadfb4f2e446e9948fa3a279e72fe1dce8f45ec"
+    },
+    "591": {
+      "filename": "中国市场监管总局公布八起网络不正当竞争典型案例.docx",
+      "digest": "c9f7e75416ade513b45076188e7e62927061fa389f95dd100c8ae960151e5768"
+    },
+    "592": {
+      "filename": "荷兰消费者与市场管理局对Roblox启动调查：关注未成年人保护风险.docx",
+      "digest": "3889c176d5d08a15078d014f4360d402b6a8a0d162f3ec591cf7216d85333c1a"
+    },
+    "593": {
+      "filename": "意大利数据保护局：大学使用人脸识别验证学生出勤涉嫌违规.docx",
+      "digest": "8344d77247cba61b6e9f0c7a9d5a34f53c8d90b58b03a63c5fce55c68f4427ea"
+    },
+    "594": {
+      "filename": "巴西联邦警察调查针对中央银行的社交媒体攻击行为.docx",
+      "digest": "7b9ef97a81019a3743a783eb3d9a23830e62700cbd8e3d9dcdbb52877fda7dc3"
+    },
+    "595": {
+      "filename": "英国广告标准局裁定Coinbase的视频点播广告和海报违反了广告规范.docx",
+      "digest": "42f060c8fdde5e38f1445424b6eefd30e821740973c1e0b06a933d3fb1deca25"
+    },
+    "596": {
+      "filename": "eDreams因不公平商业行为被意大利处以900万欧元罚款.docx",
+      "digest": "3d8fc321465f33cb1712cef713752a8e02e9900df00a3594942198342d917b36"
+    },
+    "597": {
+      "filename": "美国财政部因Booz Allen Hamilton未能充分保护敏感数据，取消与其所有合同.docx",
+      "digest": "4ef2542663f002e63d68b741730c5bf4358e3c36948d340070a2208e7be3a520"
+    },
+    "598": {
+      "filename": "韩国公平交易委员会对KT违反电子商务法行为进行制裁.docx",
+      "digest": "3e9910b858c4f8c0af3965ebb18dafb252e65263fc183c4844bb8458af6f3723"
+    },
+    "599": {
+      "filename": "英国通信管理局对Meta未遵守法定信息请求的情况开启调查.docx",
+      "digest": "78c2b234f22abe3919d8bf7afe0a2eaa2390ce73f2485cb5dbacb2cff347eca7"
+    },
+    "600": {
+      "filename": "新西兰隐私专员对Manage My Health数据泄露事件展开调查.docx",
+      "digest": "249b2dbbdc519a7ecf5cd1df8eac8c92f0acf4f68c187fd5f3ba1ebdf97e4da2"
+    },
+    "601": {
+      "filename": "奥地利DPA就Meta个性化广告发布裁定.docx",
+      "digest": "e2df3325050df42116e51b661154596a97e82fcbaeb82ac96b9ff98c492b5499"
+    },
+    "602": {
+      "filename": "马来西亚MCMC就公众投诉《中国报》线上内容开展调查.docx",
+      "digest": "9f08aa809feb8bc54317979537bf7eb774625d2a6500feef15ad0204f57d4e83"
+    },
+    "603": {
+      "filename": "英国ICO对两家公司滥发营销信息处以22.5万英镑罚款.docx",
+      "digest": "9551e2e968b4718007c4781f5e26a52ee6ebf1a372e7ef8d7f6b2c74cc4ea818"
+    },
+    "604": {
+      "filename": "罗马尼亚ANSPDCP对Continental Automotive Products SRL处以G.docx",
+      "digest": "8686bfcf85671e80df2f038d4f915da1a267befda6536d3baad9a616d6cb831e"
+    },
+    "605": {
+      "filename": "上海网信办发布网络数据安全管理典型案例.docx",
+      "digest": "1438f1b3e6ffaf03b69a16baf958c13659b4cf34debe5e3bb4fc233339bbe2b0"
+    },
+    "606": {
+      "filename": "中国国家互联网信息办公室汽车行业网络乱象专项整治行动公开曝光第三批典型案例.docx",
+      "digest": "89f92909bc355425d1f574dfb80c9e99f145de459dbe968a575d69dd487b472b"
+    },
+    "607": {
+      "filename": "意大利竞争与市场管理局对微软启动两项调查.docx",
+      "digest": "8d4885b640707f10ad593780364fbb21acfffb6ca791114206e2b7d79f553666"
+    },
+    "608": {
+      "filename": "香港个人资料私隐专员公署关注AI聊天机器人Grok被用于生成不雅内容并提醒公众安全使用AI.docx",
+      "digest": "268ed75221bda340e46136637943ac780a1b56735229017d591b57ea3af20aec"
+    },
+    "609": {
+      "filename": "英国Ofcom就Snapchat非法内容风险评估合规性保障措施.docx",
+      "digest": "93c4275e08f02164f661130c21ece671aacfcfdc39d9894d25421a56e5b78181"
+    },
+    "610": {
+      "filename": "英国Ofcom对Novi Ltd未能有效阻止儿童接触色情内容展开调查.docx",
+      "digest": "e586322575b95e275c6faccff596f0775b5e758be5e02c62d7defce63d4794ba"
+    },
+    "611": {
+      "filename": "英国Ofcom调查Sun Social Media Inc.未能有效阻止儿童接触色情内容.docx",
+      "digest": "0474b626ad87d833746a5159854bed40c264c3aedc2aecaa86c54620dd937a2f"
+    },
+    "612": {
+      "filename": "印尼数字部要求Meta就Instagram用户数据安全问题作出解释.docx",
+      "digest": "dc94d4c2813b18989364b4a4e2d9aaf05742f5f969d40f71d0106ed424585353"
+    },
+    "613": {
+      "filename": "中国市场监管总局依法对携程集团有限公司立案调查.docx",
+      "digest": "1b1b6d94e5b63f526e30cfc0f67fb83e5d2754f08a967f4d300a489732e5ddd7"
+    },
+    "614": {
+      "filename": "韩国通信委员会对谷歌应用商店施加限制性措施.docx",
+      "digest": "4c8a4895e746e20e2019d2b7fc0970973ec335a373c30f143bce1d9981f88015"
+    },
+    "615": {
+      "filename": "美国FTC对通用汽车未经同意分享驾驶员精准位置和驾驶行为数据采取行动.docx",
+      "digest": "51772ebd7109a341ec9e50090b900b67e96369f3e6ab869eba78d6434fcedcca"
+    },
+    "616": {
+      "filename": "巴西经济防御行政委员会维持暂停Meta更新WhatsApp商业解决方案条款的初步禁令.docx",
+      "digest": "b395b59bd836eca576fedc587993c43535ec7d9cd837a0a504bccc72e5357cc2"
+    },
+    "617": {
+      "filename": "加拿大隐私专员扩大对X平台及xAI的调查：涉嫌未经同意生成AI色情深度伪造图像.docx",
+      "digest": "876d7eb3aeff6b83b06761406a0cfadf05bd43d0f5e1e48b7d533478175352a5"
+    },
+    "618": {
+      "filename": "国务院反垄垄断反不正当竞争委员会办公室对外卖平台服务行业市场竞争状况开展调查、评估.docx",
+      "digest": "ce86a14720eb1d58a8faeff4cb075c91592693fb3b7b0fb5e66135ecac1d0c1d"
+    },
+    "619": {
+      "filename": "澳大利亚eSafety对Grok被滥用生成成人内容表示担忧.docx",
+      "digest": "b906a66984041417df6e3df3d650c5acdbb27e198b38ebdb3d9514a2e6050767"
+    },
+    "620": {
+      "filename": "法国CNIL对FREE MOBILE和FREE公司处以4200万欧元罚款.docx",
+      "digest": "1f4aa5c173f98b49cb41cc679a45df95ce405efcb5b16f6938babf108649e5f7"
+    },
+    "621": {
+      "filename": "梁某;某人工智能公司网络侵权责任纠纷一审民事判决书.docx",
+      "digest": "6a444883bfc036e5cc17c1f3bd72df6d97f755831f5b61e3a4a0fe285dd5ed15"
+    },
+    "622": {
+      "filename": "巴西数据保护局延长企业提交ECA数字法案合规信息期限.docx",
+      "digest": "16f14d16b7a2657cd819819fa6c16cf1e79ed895e759a968fc78b7851aa4d89f"
+    },
+    "623": {
+      "filename": "韩国个人信息保护委员会对Coupang所有个人信息保护法违规嫌疑行为进行彻底调查.docx",
+      "digest": "45ff0a4234c9db3bd9792905bc20b9050e577f725a2508dbd6aecf785dc786ef"
+    },
+    "624": {
+      "filename": "汤森路透企业中心诉罗斯智能公司著作权侵权案.docx",
+      "digest": "062e39db078a28144066b2a2b8e106a0a731fbdff4b42ac2811b4d8a758b4cd0"
+    },
+    "625": {
+      "filename": "Thaler诉Perlmutter案.docx",
+      "digest": "6d78b2edfd3dca5d12936fa3033a022dd547cedea7226a8f3191f3bd01473a19"
+    },
+    "626": {
+      "filename": "塞勒诉维达尔案.docx",
+      "digest": "9fd7e3dee18d559b390537849a1f7828670a87116f6e1151f70f455da7a71db2"
+    },
+    "627": {
+      "filename": "Bartz诉Anthropic PBC版权侵权案.docx",
+      "digest": "46869293a004dece20e0ae6425c4df97c3f400eec244d4944682eed611cc0dc4"
+    },
+    "628": {
+      "filename": "卡德雷诉Meta平台公司.docx",
+      "digest": "fc031ab8fb778909ce12cb4c66ee0b2602adb8424f08fb0ff72aa60e58cf443b"
+    },
+    "629": {
+      "filename": "Anthropic PBC诉美国战争部案.docx",
+      "digest": "0aa79732e3ee2c0f608cc456b13c435ba036a48c7129b38170b83c0027e9fce3"
+    },
+    "630": {
+      "filename": "艺术家诉Stability AI等公司著作权侵权案.docx",
+      "digest": "ee3c75c86fb17261f47ddbad1222f94bba454199caadcd9b347ecdd94135b44f"
+    },
+    "631": {
+      "filename": "萨拉·西尔弗曼等诉OpenAI公司著作权侵权案.docx",
+      "digest": "bfa4e2c798566b09e3109cdd8ef21ba196d8226453136c53a072465235b9c16b"
+    },
+    "632": {
+      "filename": "纽约时报诉微软和OpenAI版权侵权案.docx",
+      "digest": "81affede9241b4dfb66b38d1136c5090914679fe9e08ca715250f5de94717645"
+    },
+    "633": {
+      "filename": "Tremblay 等诉 OpenAI 著作权侵权案.docx",
+      "digest": "9286fceb8e93f16c3bca744e0ba958c90280ba9c78287e4e6a7609e1e2363a72"
+    },
+    "634": {
+      "filename": "美国作家协会诉谷歌案.docx",
+      "digest": "bfb2beaf412281108dacc68af30c38e45a13426a36c63aa978de204581c3f829"
+    },
+    "635": {
+      "filename": "美国平等就业机会委员会诉iTutorGroup公司案.docx",
+      "digest": "95881d7a4403b76e1865980ef6f9231754b63f985500eded0053908efb7d442e"
+    },
+    "636": {
+      "filename": "Mobley 诉 Workday, Inc. 案.docx",
+      "digest": "f3fd269acb0306a2a635f839911028a943cc6cf9921debd0fa639c3fc4ace01d"
+    },
+    "637": {
+      "filename": "Louis 等诉 SafeRent Solutions 等案.docx",
+      "digest": "d4f8f93af0c4b96d88176cf8cd9c66bef768a6208e2da6006cccda62dd88617d"
+    },
+    "638": {
+      "filename": "Walters 诉 OpenAI, L.L.C. 案.docx",
+      "digest": "c67a330e3ed646be60c3819c050c19dbaa9ad83b3a441f6034ce943745eaa974"
+    },
+    "639": {
+      "filename": "Lehrman 诉 Lovo, Inc. 案.docx",
+      "digest": "f4b00772db3a6ef53060bee61a85684cf4dcc1f1d01fb1f9c4b29ddc90b7e1a7"
+    },
+    "640": {
+      "filename": "Clearview AI面部识别数据隐私诉讼管辖权争议案.docx",
+      "digest": "da91dcf3499a4e6b71eb547417f412d2aecf03208ab5cac0eb06be0cfffc6d5a"
+    },
+    "641": {
+      "filename": "联邦贸易委员会诉来爱德公司数据隐私和面部识别技术滥用案.docx",
+      "digest": "15c7933417fff82ae0772593270940b2cd560872a2b3f105ab30a31fd1dee215"
+    },
+    "642": {
+      "filename": "威斯康星州诉卢米斯案.docx",
+      "digest": "887884585501d8ea9847fccbf25082788cbb3dbb9f2ea99c4f0c5fd88327b03c"
+    },
+    "643": {
+      "filename": "Nazemian 等诉英伟达公司著作权侵权案.docx",
+      "digest": "b3489c4f84d924fe2d55ee28c461059b4a7ee305609b00be2928cc53da0abe9f"
+    },
+    "644": {
+      "filename": "音乐版权人诉Anthropic公司AI侵权案.docx",
+      "digest": "c89afdc7bbd6ce4e73ba82ab8f917dbe1512638ad870ccc302d7ddbc4dda0d1b"
+    },
+    "645": {
+      "filename": "Open Communities 诉 Harbor Group Management Co., LL.docx",
+      "digest": "e99fba97ccca7af3f0974a9a0879d8b410c3eaf00b94a8da174d89c169cce28d"
+    },
+    "646": {
+      "filename": "Getty Images诉Stability AI案.docx",
+      "digest": "46e77e25dd0b6932a41d853a06e84062b9b39f58ad521ed18bf637734aa520c2"
+    },
+    "647": {
+      "filename": "优步司机“工人”身份认定案.docx",
+      "digest": "2edb57df2918cac7bb1b352556397524b62bb6383c5369bb4e922b7c650e791e"
+    },
+    "648": {
+      "filename": "UF and AB诉Land Hessen.案.docx",
+      "digest": "f7c01c110a1d29dbf557c12b393dd9646651886b9c23d2536e47d81ef15ed1a1"
+    },
+    "649": {
+      "filename": "比利时人权联盟诉部长理事会.docx",
+      "digest": "232df925c2dcdf2db1d79081deab91eeee9b127e6371bfd70834be350b246a5b"
+    },
+    "650": {
+      "filename": "奥地利邮政案.docx",
+      "digest": "0d7b4a8e304a730c2136f01d73ff2a5fcc50cd6fb6bd7875a74185b2a5523575"
+    },
+    "651": {
+      "filename": "Quadrature du Net等人诉Premier ministre等人.docx",
+      "digest": "15dc903c38f889301eb3a7b720cbf6ac23f2b0f67ffbdc4f7be031f8b6ec45bb"
+    },
+    "652": {
+      "filename": "ZQ 诉北莱茵医疗保险医疗服务机构.docx",
+      "digest": "60c932bca151879ca856aa98e7988d5ec3a7281dc44e0af8988b0ba885965a4f"
+    },
+    "653": {
+      "filename": "F.F.诉奥地利数据保护局案.docx",
+      "digest": "b55f1836cda727302a00c6b81f41f88f58296320f011696fc16a12d8b6ca1349"
+    },
+    "654": {
+      "filename": "MK v K GmbH..docx",
+      "digest": "8ab5508b850b0a919f41394fd590b28580c939947da1d0a8f4ce1e463915fab2"
+    },
+    "655": {
+      "filename": "法国最高行政法院关于Parcoursup算法透明度案的判决 (1).docx",
+      "digest": "c065d671961b1c1662a28672bb4790ef55c2ca1633e96372db224ca198cdf802"
+    },
+    "656": {
+      "filename": "国家视觉健康中心和卫生部诉维尔纽斯双人健康监察局.docx",
+      "digest": "8e675904c52722a97edb401deb7400738780d39bee2fc723f9a2f4523265617e"
+    },
+    "657": {
+      "filename": "杭州互联网法院抖音刷量不正当竞争案.docx",
+      "digest": "3ef122cde83339e714e2684daf0bd941e6ebef9eee15a46457b47912685cfdd3"
+    },
+    "658": {
+      "filename": "李某某诉某网络科技公司网络侵权责任纠纷案.docx",
+      "digest": "f999e1f000667ba6d75a9c90b59d9e5711b4819be5c072936cdeb663845ca804"
+    },
+    "659": {
+      "filename": "梁某、维某实业公司与某查科技公司网络侵权责任纠纷案.docx",
+      "digest": "04fcf389a5c5dcc85c9887a9c35445c3a0e49b39b77a055c19af8f5f942137cb"
+    },
+    "660": {
+      "filename": "王某与某信息公司网络侵权责任纠纷案.docx",
+      "digest": "45c018127e4efe691310a6dd052bd929f2d9451a047ec53847023542b473190a"
+    },
+    "661": {
+      "filename": "田某与某物业公司隐私权、个人信息保护纠纷案.docx",
+      "digest": "8fb4902b9cda237e2c35ea80f2d18ab23c5c814ece9de7e0ae98b090a380fba0"
+    },
+    "662": {
+      "filename": "周某某诉某电子商务公司个人信息保护纠纷案.docx",
+      "digest": "fa6867f2e40955bccb8f6550fd3af53c4f4af17e5d3717237ff86269bc746b19"
+    },
+    "663": {
+      "filename": "淘宝（中国）软件有限公司与安徽美景信息科技有限公司不正当竞争纠纷案（-生意参谋-案）.docx",
+      "digest": "bda732696e095c3fc44ff187584a59045d3be0baae507fc231b2e8aad13662f0"
+    },
+    "664": {
+      "filename": "北京某科技有限公司诉杭州某网络技术有限公司、程某阳侵害作品信息网络传播权及不正当竞争纠纷案.docx",
+      "digest": "f2f72f498091871f5dd1cc5f4963a2fd0d54825e34fd85af831f603d3a8a4afd"
+    },
+    "665": {
+      "filename": "欧盟人工智能责任指令提案.docx",
+      "digest": "9ec3c177cb5cf278b6e4862e83f6b88e1c26e3dd90430ff957748b345e1fb907"
+    },
+    "666": {
+      "filename": "赵某某与浙江某网络公司网络服务合同纠纷案.docx",
+      "digest": "03a7204ce94e2a96bf0757cc953bff99344883e37514abaf4ad14744f9418e2b"
+    },
+    "667": {
+      "filename": "欧盟商业秘密保护指令.docx",
+      "digest": "3a0216e177033af6fd861703cabe7d275d0ce410688d671c19270f8b8e5a31bf"
+    },
+    "668": {
+      "filename": "欧盟电子商务指令.docx",
+      "digest": "6d4d70523b70af8aa8d5bc185280a8032a46ed53a51910e2968b55f2e593c3ba"
+    },
+    "669": {
+      "filename": "欧盟不公平商业行为指令.docx",
+      "digest": "0bd915a05a64ad4cdc440d2396b83d8fb1cb85aa5ac8dc7ad87fe8a79247276a"
+    },
+    "670": {
+      "filename": "欧盟关键原材料法案.docx",
+      "digest": "1129a498158f4835fe7a4802144ec28b6ff566b9a30c1775c44e9103ffb69558"
+    },
+    "671": {
+      "filename": "欧盟《电子通信隐私指令》（ePrivacy Directive）.docx",
+      "digest": "8abcffc1934dd09082a9b56c4d01233ed28e3d221dad020d076f32901170c28e"
+    },
+    "672": {
+      "filename": "欧盟执法指令（LED）.docx",
+      "digest": "8cb883ffe300d27ba2a3b6ae2ee2f98d4869e1bf7dd2350dab65803ea680b9fe"
+    },
+    "673": {
+      "filename": "欧盟《芯片法案》.docx",
+      "digest": "a5ebde8a152c564487c2e77b6c1ee472b3dd43fd5dc6b63871740bf82b82d6bf"
+    },
+    "674": {
+      "filename": "欧盟消费者信贷协议指令 (CCD2).docx",
+      "digest": "9af20b15181fc444ca027f7d3c7c1eaedee53d0da580f0fe011fe7d2f6dbfa85"
+    },
+    "675": {
+      "filename": "欧盟机构数据自由流动条例（欧盟）2018-1725.docx",
+      "digest": "e81466a7cc758bd19524cda28f3da85f0ece45a59f0806e341e3b6b33e7e63cf"
+    },
+    "676": {
+      "filename": "欧盟非个人数据自由流动框架条例.docx",
+      "digest": "6d02d40f895286035ae0f55228039b8872ae80aba17d34ef3d85783ea43199e8"
+    },
+    "677": {
+      "filename": "欧盟反洗钱和反恐怖融资指令（AMLD6）.docx",
+      "digest": "e7ebd8a60a939a8e8efa590c99e551baf15a88935793559ec48ae90f65978e8b"
+    },
+    "678": {
+      "filename": "欧盟开放数据和公共部门信息再利用指令 (修订版).docx",
+      "digest": "946b53ca9296bd0429c28690e026756c202201b55ca169f50f774f1e72a312d1"
+    },
+    "679": {
+      "filename": "欧盟加密资产市场监管条例 (MiCA).docx",
+      "digest": "3b1dc4ed9419bcc7d817fcead7d124b941351f25fed39d817f0ff908585257e9"
+    },
+    "680": {
+      "filename": "国际数据传输标准合同条款实施决定.docx",
+      "digest": "2fd9449e0ae46922c81635bde86966f584456071c519d8069cd79f70b0be4004"
+    },
+    "681": {
+      "filename": "欧盟即时支付条例.docx",
+      "digest": "e922d22af83ccc794387b4029710c96b95a5495b974aaed742546caea6a5dd94"
+    },
+    "682": {
+      "filename": "欧洲健康数据空间条例.docx",
+      "digest": "a5c98f4e1a109599e8dafa44f1c2c922b1601b57e8dc2dca239b8a4e7f8292c6"
+    },
+    "683": {
+      "filename": "欧盟委员会授权条例 (EU) 2018-389：关于强客户认证和安全开放通信标准的监管技术标准.docx",
+      "digest": "7fb3614b6a4a58a52d2ad5ee7cfe0ecfc9ebb32413bed665370c202b718dca3d"
+    },
+    "684": {
+      "filename": "欧盟开放数据与公共部门信息再利用指令 (修订版).docx",
+      "digest": "3c9891a74e9e4e2eee901e64b7e69ca81843a3912de2f70d5d2d78cb22c11472"
+    },
+    "685": {
+      "filename": "欧盟支付服务指令（PSD2）.docx",
+      "digest": "01536d7feb9c0e0b1783638183cc75b596e4eb6542fc4ef16cb2153a42b2363a"
+    },
+    "686": {
+      "filename": "欧盟医疗器械法规 (MDR).docx",
+      "digest": "fc58e345d424b711693078ba6b612a3b0852c4a616ef9fdcfa38a805745f2d71"
+    },
+    "687": {
+      "filename": "欧盟控制者与处理者之间的标准合同条款.docx",
+      "digest": "c39fb19decb071b495e02b00b6e351597c0e46c9f2556903571eee364dd5de08"
+    },
+    "688": {
+      "filename": "欧盟-美国数据隐私框架充分性认定实施决定.docx",
+      "digest": "a4a271ff0d01ade166c94e802de9150c83910522a6bb0780896b1535d43f6d1b"
+    },
+    "689": {
+      "filename": "废弃电气电子设备指令 (WEEE 指令).docx",
+      "digest": "eac6dc9fed908c0de1093450bc8ff1f91c729b491bf327e2bcbfa2cb272fb340"
+    },
+    "690": {
+      "filename": "欧盟关于限制在电气和电子设备中使用某些有害物质的指令 (RoHS 2).docx",
+      "digest": "f0599ddea55c7b943edac9f3cc73267f59d7ece7c680088267e6206a68428628"
+    },
+    "691": {
+      "filename": "欧盟电池与废电池法规.docx",
+      "digest": "626829d3a8066433919ae5572308b76fe1335d51c4a2c2fc7077bb91b5360324"
+    },
+    "692": {
+      "filename": "平台对商家公平与透明度条例.docx",
+      "digest": "26d688c92eba3b198bd804c7086620c832bebb0b09cf31a972ab9ec41dcc4483"
+    },
+    "693": {
+      "filename": "欧盟指令2024-825：更好地保护消费者免受不公平行为侵害及为消费者提供更充分信息来助力消费者推动.docx",
+      "digest": "63ee4f50344358ea3eedc603b329126acfd06c919e4ece6391a3b8a5eafe940a"
+    },
+    "694": {
+      "filename": "在线打击恐怖主义内容条例.docx",
+      "digest": "f0d3bee8a3ef6638c82733115d7ceb38268c774f4d81827025f65abe2ad3fc49"
+    },
+    "695": {
+      "filename": "欧盟关于促进商品维修的共同规则指令.docx",
+      "digest": "bfcb8e76b6c201c45d6be0281e9379d2b4c1bf857571179d06ac3854ca7f8f2a"
+    },
+    "696": {
+      "filename": "欧盟视听媒体服务指令修订案 (AVMSD).docx",
+      "digest": "708abcb33daa9e344e7d4fe436d8c88405603540fa27734e2cf415f4b5c4513d"
+    },
+    "697": {
+      "filename": "欧盟可持续产品生态设计要求框架条例.docx",
+      "digest": "8cd13155b7b99cae85a5e925fd7ca0a5a33d4c81c9a44d7a77b4d1143ba6949c"
+    },
+    "698": {
+      "filename": "欧盟数字单一市场版权指令.docx",
+      "digest": "5aa5b6b767108c3a28e0efbae9986f865de3a2b0d61e89f5d88b9d86687dc6a6"
+    },
+    "699": {
+      "filename": "欧盟2016-2102指令：公共部门网站和移动应用无障碍化.docx",
+      "digest": "0724cad7cffd7ff92146105b4c1f2ffed666c42d7e3ce3aa1981e1c918e1c603"
+    },
+    "700": {
+      "filename": "欧盟政治广告透明度和定向投放条例.docx",
+      "digest": "0ce9cc67c2a45685ab0dab1d091b0b045c71817e91914b086c8d18c9895aa866"
+    },
+    "701": {
+      "filename": "欧盟禁止地域封锁法规.docx",
+      "digest": "7fb145d91a502dbe7cf945b6954a52ef184aa2aafa0e642ca0395043dc7b0013"
+    },
+    "702": {
+      "filename": "欧盟在线内容服务跨境可携性条例.docx",
+      "digest": "64282b92600c382f8b90d2a53d44c4bacc0c0b1c52150764df4cccc3c9cc95b0"
+    },
+    "703": {
+      "filename": "欧盟机械产品法规（EU）2023-1230.docx",
+      "digest": "5dcd98a243d6c5c885ce86d5b9c8b2d0b9db9c99f17fc931fcde745ea0b56e62"
+    },
+    "704": {
+      "filename": "在线广播与转播版权指令.docx",
+      "digest": "ed2984a99b8fff98dcd0572614b4a615e069ba7a0afeb6adcd0228b1ba94d862"
+    },
+    "705": {
+      "filename": "欧盟产品市场监管和合规性条例 (EU) 2019-1020.docx",
+      "digest": "c9ca24fdfb5b9f31b392e77b4beaed2746357dd4cad9426f71912266ed6a218f"
+    },
+    "706": {
+      "filename": "通用产品安全条例 (GPSR).docx",
+      "digest": "0c0561d7ca2e602ba4ddf4973d179d74ecf1501a7ea5c7dd46cb83116f5ad114"
+    },
+    "707": {
+      "filename": "欧盟媒体自由法案.docx",
+      "digest": "9ac9befefdf43bc6a6fd8415ee4bfcada9beba7dc2f9a7e85726419c381cf138"
+    },
+    "708": {
+      "filename": "关于欧洲议会和理事会(EU) 2017-2394号法规 消费者保护合作条例.docx",
+      "digest": "76163da41bce463ceb607865a130f2f254875db6651d6d3f39c869222e4c76e1"
+    },
+    "709": {
+      "filename": "欧盟网络与信息系统安全指令 (NIS 指令).docx",
+      "digest": "15ad127e4534293a46264b5fc341cf57aac423530b6f7d9a0a57ebb04de10d31"
+    },
+    "710": {
+      "filename": "欧盟网络安全指令（NIS 2指令）.docx",
+      "digest": "4d83d5a5456d8bd07116ecc81f821428f3a14f14a325161df85a10eecaba12f5"
+    },
+    "711": {
+      "filename": "欧盟网络韧性法案.docx",
+      "digest": "13659155a22b388c9f9ad2c74d4b22984042c39dcf921df7ac64ce4c438f9cc3"
+    },
+    "712": {
+      "filename": "欧盟网络团结法案.docx",
+      "digest": "89e84bf2af1c6e97d4c62af29942c7010bfdd906ed784ceb6fdfaf7e621aa7f1"
+    },
+    "713": {
+      "filename": "欧盟消费者替代性争议解决指令.docx",
+      "digest": "b05d4b0302e8854b9b50ebc5274b1e14e6e52efcae289c510e1465c1d47ad31d"
+    },
+    "714": {
+      "filename": "欧盟2020-1828号指令：消费者集体利益代表诉讼.docx",
+      "digest": "cde1363176cb70ca1c977dde6beb38a3acf500e2a4daf2f0642f6d60e1260740"
+    },
+    "715": {
+      "filename": "欧盟消费者保护规则更好执行与现代化指令.docx",
+      "digest": "e015be524e5661d4babc468d5d3bbdf50766b02fef3d2b9abb01d9bb87652c27"
+    },
+    "716": {
+      "filename": "数字运营韧性法案（DORA）.docx",
+      "digest": "2136a074fc30a20e1c2509b00d14dd2f788ef945f77af93b19ef46aff93ad0b8"
+    },
+    "717": {
+      "filename": "欧盟货物销售合同指令 (EU) 2019-771.docx",
+      "digest": "a8df8853d3feeeb0e6ecc55cdd882d4e55b178a62650c76f72f84a80f3a32759"
+    },
+    "718": {
+      "filename": "欧盟关键实体韧性指令.docx",
+      "digest": "8b101259bb36ca4e1da54475f0ff44fdd3589393689eb5b01353b9970093bcee"
+    },
+    "719": {
+      "filename": "攻击信息系统指令.docx",
+      "digest": "2bb2a8a383ad20a38b973c82e0d4238c16fcecbc2790cebd3845ab80bfb66abd"
+    },
+    "720": {
+      "filename": "欧洲电子通信代码.docx",
+      "digest": "df5e4d4e286a7ec50a9b5aab44f30afccc187368040caeb52b855ce32d0e00e1"
+    },
+    "721": {
+      "filename": "欧盟消费者权利指令（2011-83-EU）.docx",
+      "digest": "09ce734cc92ec4fac5e7e118e81cd796ccaefb58796aa43a5a556b68e0337402"
+    },
+    "722": {
+      "filename": "欧盟开放互联网接入条例.docx",
+      "digest": "2d51aff15c567d2f14cfae1b7f5dc0ae4fc10c5d589970b8ec4553afafff99c7"
+    },
+    "723": {
+      "filename": "欧盟漫游条例 (EU) 2022-612.docx",
+      "digest": "48e88c88995940dee57ebe68474afcccbcb6780640f682f7505042631867ee50"
+    },
+    "724": {
+      "filename": "欧盟千兆基础设施法案.docx",
+      "digest": "9f385e66f4a59c12f94f5130467d51c2c76d52f38ec43b1cebc0fc3fae988d6f"
+    },
+    "725": {
+      "filename": "无线电设备指令.docx",
+      "digest": "fe6fccabef9eda3bdd0d95121ac24cc29cf7c20b1bcbb7c9421a806d9ee7ed50"
+    },
+    "726": {
+      "filename": "欧盟单一数字门户条例.docx",
+      "digest": "af0ecda30f175ed938a7c06c8e94fdbce2e0509fed234f776783d740c47c0205"
+    },
+    "727": {
+      "filename": "无线电设备网络安全授权条例.docx",
+      "digest": "2c824c94d1bebbcd8a253fa8b87f9ddb8c611f6bc39d87c863a7de6c382dcbd7"
+    },
+    "728": {
+      "filename": "欧盟电子身份和信任服务条例 (eIDAS).docx",
+      "digest": "c9d88966d2fb4af7c3f907238003a2df3f3c1d0afee691a44076ce9eea1b070c"
+    },
+    "729": {
+      "filename": "欧盟公共部门互操作性法案.docx",
+      "digest": "90fea3c943d1bb5a16cd66d3ddde89d6410a33f7b0c3bf8ba58031213f3d3186"
+    },
+    "730": {
+      "filename": "欧盟修订电子身份识别和信任服务法规（eIDAS 2.0） (1).docx",
+      "digest": "09b5f363304f6bccecd06d1f65ef28f61e1dd0fdd32e16606ce919da5d920bc8"
+    }
+  },
+  "platforms": {
+    "p-2332f6302fadd106fb1a9042": {
+      "filename": "拼多多_平台档案.docx",
+      "digest": "b40750c171ddaef97f776bccb1dd4cface1b7ebb555b721f4d6287524516b149"
+    },
+    "p-20a7b5e06a76b7d975b7bbfb": {
+      "filename": "OpenAI_平台档案.docx",
+      "digest": "26359b0d4ebed77032abfdc3867b4231f6f13428ed9fe7f011ea246cc4a37e79"
+    },
+    "p-40ecc93783b729bbbf1ae318": {
+      "filename": "奈飞_平台档案.docx",
+      "digest": "0ee1a19d441f78c733df90e763fcfe9f4ba8f5fd2447410f119e973b4b40255d"
+    },
+    "p-20d340ceea0b419f8e856613": {
+      "filename": "Naver_平台档案.docx",
+      "digest": "10ce812076e1ad1882a7ea4502f4c14ca8bd6556675355a63148c4a5418b885a"
+    },
+    "p-5fb76f6fa22baed37feaf62b": {
+      "filename": "月之暗面_平台档案.docx",
+      "digest": "12e9462ea6cb225793b1bb3ace18c9f57d5f32edd2ab6ddcc243d7357ea7d831"
+    },
+    "p-20cc0fbf850a92039a22d773": {
+      "filename": "Mistral AI_平台档案.docx",
+      "digest": "3026a36e2bb719c7d9189884f775b6aa541959f9593765254ec23e9d3ce7ae44"
+    },
+    "p-c42d6825daa78e520b2c84ea": {
+      "filename": "xAI_平台档案.docx",
+      "digest": "dc898b8d86cdcce027552a6983635e53db38f760c4700ba012102fb332843a9f"
+    },
+    "p-4475755f5af86e733995f78f": {
+      "filename": "微软_平台档案.docx",
+      "digest": "cf81e8adb9e57101062d8e9571a8c9d2ab900a1ab243d3775dce4394e512bc0b"
+    },
+    "p-ab52e9129cf069f418c584b4": {
+      "filename": "爱彼迎_平台档案.docx",
+      "digest": "e299162f3d809d78f3f941219a6b559ac21cfbc78295e6926b5ec12cde81c029"
+    },
+    "p-100f1fe519c3a5c8a63f0aa4": {
+      "filename": "美团_平台档案.docx",
+      "digest": "e7a539a59fec4b85ba7a34df75870cc8223b71518d5bfae7adc177d8941d6f47"
+    },
+    "p-dd3c0b3b68a2ebb1c8de3113": {
+      "filename": "领英_平台档案.docx",
+      "digest": "fb2246e300fb074c996a0181ba4ac82f9853213ab966dfae73704a9d3f6471aa"
+    },
+    "p-69635fd83615681bcc7ce5aa": {
+      "filename": "快手_平台档案.docx",
+      "digest": "6ddaba20cb7b9b47d72182c0a1793eb8cd98b2e613a360290bcf4d977e635bc0"
+    },
+    "p-fcb27303a415fcd28c2a0293": {
+      "filename": "Kakao_平台档案.docx",
+      "digest": "354521512c4923cb021dd0b1f7f88b7928bf0823d657b64ca6e3b7d27a331d1a"
+    },
+    "p-0a1f176ec43ca4df55b8080d": {
+      "filename": "京东_平台档案.docx",
+      "digest": "6ce5cc458980b4840c459533576a7bd3be3088d582b6bff89be4df606ced3f2c"
+    },
+    "p-607b062176d5ccd6bc910157": {
+      "filename": "Hugging Face_平台档案.docx",
+      "digest": "f175bb5886ceb3ef76a66afeabb046f8e23908913811c59c3ac1bd4dd5d40601"
+    },
+    "p-84c7d44e8cdf7658b4e0f6f9": {
+      "filename": "Grab_平台档案.docx",
+      "digest": "a42fd418003f7abb67d9c71fce631ec65992d418fbdc41c9fce039e9d95ccc54"
+    },
+    "p-ad981d72cac2bab73ee1e4c7": {
+      "filename": "GoTo集团_平台档案.docx",
+      "digest": "5fb06717af3557389643a3953e49669aa92d9b302744c19cbd43bab977ff1db2"
+    },
+    "p-4bea590351f8ea303081f13e": {
+      "filename": "小红书_平台档案.docx",
+      "digest": "a8f4fbeb728d6bfc0e187bfd2c3f6e37f4ae6146292c63f5a557f346f878fb59"
+    },
+    "p-d415db17fadf2058dd52e578": {
+      "filename": "深度求索_平台档案.docx",
+      "digest": "df26e99b55f7e2c872c78b2e72a0aa0602e3a1d55b7a43994e879199fb24abee"
+    },
+    "p-99649554a3c004387bcdc587": {
+      "filename": "Coupang_平台档案.docx",
+      "digest": "6a86ca57dd0e4b2d107edfb4df20d6c9e9be6b62264b1afc20a53cc8777981bd"
+    },
+    "p-ce38af48e1f375c216d38049": {
+      "filename": "缤客控股_平台档案.docx",
+      "digest": "67d76cf15e440d7452cadfc226d77f2b1c55cec42c865d00e06ce96b622a0940"
+    },
+    "p-543acacf9e0436d18de7c5ba": {
+      "filename": "哔哩哔哩_平台档案.docx",
+      "digest": "c90c5befc855dd1b3602089ce856abb9e40eb822ecbddfe6aa31224ba5cec076"
+    },
+    "p-576595b7ebd31b0c9f56ac26": {
+      "filename": "百度_平台档案.docx",
+      "digest": "ecf3d689d33be337bb672be2b7fba67b8ac80431bb5044a5ca48de0a402fae80"
+    },
+    "p-20219e3b89348cc1dd2ff1d4": {
+      "filename": "智谱清言_平台档案.docx",
+      "digest": "111b007e1af1d6eb6dfe377f3f3c09f647dfd54106573918ab0208835e08c7fa"
+    },
+    "p-ac9a3792022681152ca7370c": {
+      "filename": "Anthropic_平台档案.docx",
+      "digest": "b857acf327b32e8778b76a8fbb877542e515020783529939ebc80e6675c0ed75"
+    },
+    "p-d47dbdcabf05735a0055ecd7": {
+      "filename": "蚂蚁集团_平台档案.docx",
+      "digest": "4236a0251a1c191015f923d3e56032b6463b4b0750637e26b9d6bf585c09cd3d"
+    },
+    "p-76eca8fb00e59872b2bbce33": {
+      "filename": "MiniMax_平台档案.docx",
+      "digest": "d689adec8391f59fb448589eaa937f01409f40b7e9bae23ae6962cda52db88fc"
+    },
+    "p-d2db9c954e11bfd8c6afda0e": {
+      "filename": "冬海集团_平台档案.docx",
+      "digest": "4b66ae75c7c0a5c82d369ef9afe71c4d2f106d3e9a9fe7def493cb08fc9532d0"
+    },
+    "p-e88f8b351793977c52ee02d9": {
+      "filename": "乐天_平台档案.docx",
+      "digest": "2891f069647a0b6e1ac2f4b5dd6ee568cb9008a8d30314c529f127443c5bf46c"
+    },
+    "p-fbe742d7abce40965bc48ce2": {
+      "filename": "Apple（App Store - iOS）_平台档案.docx",
+      "digest": "b5bb5521a9edc0e2e879acfd993ab9aa50b4d567d0f7dc1027f7ba24c525878d"
+    },
+    "p-b2badc10d0a62892f209d829": {
+      "filename": "阿里巴巴集团_平台档案.docx",
+      "digest": "dea973b307216c500a8f63a2053bf429896d28b1e8d3998fc6b270c0652a51a2"
+    },
+    "p-d276ee4c8a84132f6605fcae": {
+      "filename": "Google（搜索 - YouTube - Android）_平台档案.docx",
+      "digest": "11f536398fedfa7bd1fe96d0f0fcd6796c9661e24a982758f8f40443f3a7d236"
+    },
+    "p-a8bb7dcb9ede76613997ba8c": {
+      "filename": "Meta（Facebook - Instagram - WhatsApp）_平台档案.docx",
+      "digest": "53a68ebd6f01405b0f19680ecc8186daed871befacde0a0c6313119c022df4e4"
+    },
+    "p-c531a1304b44d7e69e4bbb73": {
+      "filename": "TikTok - 抖音_平台档案.docx",
+      "digest": "ece93790dc136d2da42976d60291bed32861553980d33e97e49fc7f4821cb4fd"
+    },
+    "p-48850f0c2249a8f191b2c17b": {
+      "filename": "优步_平台档案.docx",
+      "digest": "64e0affe04d70fbc95d56b8fe79968c0e6363afdace6aa9bfd06febfea64a87b"
+    },
+    "p-b70489481a11c6b1237efbf6": {
+      "filename": "腾讯_平台档案.docx",
+      "digest": "0bb54bd107fa9f90eeea5d05a974f37ad1984727b2db69f659d9cba325de5d81"
+    },
+    "p-03e47341b3b010ee8d126175": {
+      "filename": "Spotify_平台档案.docx",
+      "digest": "bc3239e59a7ae6edaaba63b47acebb22a71ce85a0158f4b44d3017dc3dc60034"
+    },
+    "p-debe3b75974b918cef5df217": {
+      "filename": "Shopify_平台档案.docx",
+      "digest": "a6ac82b8ad7d3ea159bab728fe8bb3d3aad4b963d5b50d719e0bf0093f3d8e74"
+    },
+    "p-964c4c85443793960583f107": {
+      "filename": "希音_平台档案.docx",
+      "digest": "bf4854e17d021a0d3a04f4768b2f7b7e37669f849b011d1cc7f927cef83ac0ea"
+    },
+    "p-99758e8e62858c6a084b7fdb": {
+      "filename": "微博_平台档案.docx",
+      "digest": "6d67f3405ce173b771af60fb3dad55c676afbe884174deceb11a32296c8952e5"
+    },
+    "p-bd8102013b5314967549e3b4": {
+      "filename": "Adobe_平台档案.docx",
+      "digest": "bcbd5aa0bfb1b8f8e2d407911d54ea1da43484baf08f8707869300681ce6e2ca"
+    },
+    "p-5da4a01df917fa29df2c9d2c": {
+      "filename": "Perplexity AI_平台档案.docx",
+      "digest": "f83517b044b99533e57a31341308ea14068b6d1789c743a868e2964df1b49575"
+    }
+  }
+}

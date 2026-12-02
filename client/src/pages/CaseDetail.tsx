@@ -1,18 +1,22 @@
-import { useState } from "react";
+import { alternativeSource } from "@shared/public-sources";
+import { ArchiveParagraph } from "@/components/ArchiveParagraph";
+import { OriginalWordDownload } from "@/components/OriginalWordDownload";
+import { useEffect, useState } from "react";
 import { useParams, Link } from "wouter";
+import { useQuery } from "@tanstack/react-query";
+import type { inferRouterOutputs } from "@trpc/server";
+import type { AppRouter } from "../../../server/routers";
 import { trpc } from "@/lib/trpc";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Separator } from "@/components/ui/separator";
 import {
-  ArrowLeft, ExternalLink, Calendar, Building2, Tag, BookOpen,
+  ArrowLeft, ExternalLink, Eye, Calendar, Building2, Tag, BookOpen,
   Scale, FileText, Gavel, Quote, Copy, Check, ChevronDown, ChevronUp,
   Download, Loader2, MapPin, Layers, Paperclip, FileDown
 } from "lucide-react";
-import {
-  DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem,
-} from "@/components/ui/dropdown-menu";
+import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from "@/components/ui/dropdown-menu";
 import { cn, TYPE_BADGE_CLASS, TYPE_LABELS, formatDate } from "@/lib/utils";
 import { FilePreviewModal, canPreview, type PreviewFile } from "@/components/FilePreviewModal";
 import { toast } from "sonner";
@@ -33,7 +37,7 @@ function buildCitation(
   }
 ): string {
   const { title, titleEn, source, sourceUrl, date, jurisLabel, typeLabel } = opts;
-  const year = date ? new Date(date).getFullYear() : new Date().getFullYear();
+  const year = date?.match(/^\d{4}/)?.[0] ?? (style === "gb" ? "日期不详" : "n.d.");
   const accessDate = new Date().toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" });
   const db = "互联网平台治理数据库";
   const org = "浙江传媒学院";
@@ -100,17 +104,23 @@ function CollapsibleSection({
 
 // ── Citation Box ──────────────────────────────────────────────────────────────
 function CitationBox({ c, jurisLabel, typeLabel }: {
-  c: { title: string; titleEn?: string | null; source?: string | null; sourceUrl?: string | null; date?: string | null };
+  c: { id: number; title: string; titleEn?: string | null; source?: string | null; sourceUrl?: string | null; date?: string | null };
   jurisLabel?: string;
   typeLabel?: string;
 }) {
   const [style, setStyle] = useState<CitationStyle>("gb");
   const [copied, setCopied] = useState(false);
 
-  const citation = buildCitation(style, { ...c, jurisLabel, typeLabel });
+  const archiveUrl = new URL(`/cases/${c.id}`, window.location.origin).href;
+  const citation = `${buildCitation(style, { ...c, jurisLabel, typeLabel })} 档案链接 ${archiveUrl}`;
 
   const handleCopy = async () => {
-    await navigator.clipboard.writeText(citation);
+    try {
+      await navigator.clipboard.writeText(citation);
+    } catch {
+      toast.info("浏览器未允许复制，请选中引文后复制");
+      return;
+    }
     setCopied(true);
     toast.success("引用格式已复制到剪贴板");
     setTimeout(() => setCopied(false), 2000);
@@ -147,6 +157,7 @@ function CitationBox({ c, jurisLabel, typeLabel }: {
         <button
           onClick={handleCopy}
           className="absolute top-2 right-2 p-1.5 rounded hover:bg-background border border-border transition-colors"
+          aria-label="复制引用"
           title="复制引用"
         >
           {copied
@@ -290,7 +301,33 @@ export default function CaseDetail() {
   const { id } = useParams<{ id: string }>();
   const caseId = parseInt(id ?? "0");
 
-  const { data: c, isLoading } = trpc.cases.getById.useQuery({ id: caseId }, { enabled: !!caseId });
+  type CaseRecord = NonNullable<inferRouterOutputs<AppRouter>["cases"]["getById"]>;
+  type PublicCase = Pick<CaseRecord, "id" | "title" | "titleEn" | "type" | "date" | "source" | "sourceUrl" | "abstract" | "aiAnalysis" | "topicId" | "jurisdictionId" | "tags" | "views" | "fullTextPdfUrl" | "reading">;
+  const { data: c, isLoading, isError, refetch } = useQuery<PublicCase | null>({
+    queryKey: ["public-case", caseId],
+    enabled: Number.isSafeInteger(caseId) && caseId > 0,
+    initialData: () => {
+      const embedded = document.getElementById("public-case-data")?.textContent;
+      if (!embedded) return undefined;
+      const entry = JSON.parse(embedded) as PublicCase;
+      return entry.id === caseId ? entry : undefined;
+    },
+    staleTime: 15_000,
+    queryFn: async ({ signal }) => {
+      const response = await fetch(`/api/public/cases/${caseId}`, { signal });
+      if (response.status === 404) return null;
+      if (!response.ok) throw new Error("档案服务暂时无法连接");
+      return response.json();
+    },
+  });
+  useEffect(() => {
+    const fallback = document.getElementById("public-case-first-read");
+    const root = document.getElementById("root");
+    if (fallback && root && c) {
+      root.hidden = false;
+      fallback.remove();
+    }
+  }, [c]);
   const { data: topics } = trpc.topics.list.useQuery();
   const { data: jurisdictions } = trpc.jurisdictions.list.useQuery();
   const downloadBlob = (base64: string, filename: string, mime: string) => {
@@ -337,6 +374,13 @@ export default function CaseDetail() {
     );
   }
 
+  if (isError && !c) {
+    return <div className="container py-20 text-center">
+      <p className="mb-4">暂时无法加载这份档案，请重新连接。</p>
+      <Button onClick={() => refetch()}>重新加载</Button>
+    </div>;
+  }
+
   if (!c) {
     return (
       <div className="container py-20 text-center">
@@ -357,73 +401,15 @@ export default function CaseDetail() {
     <FileText className="w-3.5 h-3.5" />;
 
   // Split fullText into paragraphs for better readability
-  // Strategy: try double-newline split first; if result has <=3 segments (common for
-  // legislative texts with single newlines), fall back to single-newline split.
-  const fullTextParagraphs = c.fullText
-    ? (() => {
-        const raw = c.fullText!;
-        // Try double-newline split first
-        let segs = raw.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
-        // If too few segments (whole text is one blob), try single newline
-        if (segs.length <= 3 && raw.includes('\n')) {
-          segs = raw.split(/\n/).map((p) => p.trim()).filter(Boolean);
-        }
-        // If still one giant blob (no newlines at all), split by sentence boundaries
-        if (segs.length <= 1 && raw.length > 1000) {
-          const chunks: string[] = [];
-          let remaining = raw.trim();
-          while (remaining.length > 600) {
-            // Find a sentence boundary near the 500-char mark
-            let cutAt = 500;
-            for (let i = 400; i < Math.min(700, remaining.length); i++) {
-              const ch = remaining[i];
-              if (ch === '\u3002' || ch === '.' || ch === '!' || ch === '?') {
-                cutAt = i + 1;
-                break;
-              }
-            }
-            chunks.push(remaining.slice(0, cutAt).trim());
-            remaining = remaining.slice(cutAt).trim();
-          }
-          if (remaining) chunks.push(remaining);
-          segs = chunks.filter(Boolean);
-        }
-        return segs;
-      })()
+  const alternate = alternativeSource(c.sourceUrl);
+  const body = c.reading.text;
+  const fullTextParagraphs = body
+    ? body.split(/\n+/).map((p) => p.trim()).filter(Boolean)
     : [];
 
-  // 彻底去除所有 Markdown 符号（**bold** / *italic* / # heading / `code` 等）
-  const stripMd = (text: string) =>
-    text
-      .replace(/\*\*([^*]*)\*\*/g, "$1")   // **bold** → text
-      .replace(/\*([^*]*)\*/g, "$1")         // *italic* → text
-      .replace(/^#{1,6}\s+/gm, "")           // # heading
-      .replace(/^[-*+]\s+/gm, "")            // - list
-      .replace(/`([^`]*)`/g, "$1")           // `code`
-      .replace(/\*\*/g, "")                  // 残余 **
-      .replace(/\*/g, "")                    // 残余 *
-      .replace(/\s{2,}/g, " ")              // 合并多余空格
-      .trim();
-
-  // 按编号（1. 2. 3. ...）拆分段落
-  // 策略：先将所有换行合并为空格（避免同一编号段被换行截断），
-  // 再按编号前缀拆分，最后去除 Markdown 符号
+  // Split aiAnalysis into paragraphs
   const analysisParagraphs = c.aiAnalysis
-    ? (() => {
-        const raw = c.aiAnalysis!;
-        // 将换行替换为空格，使整段文字在同一行便于按编号拆分
-        const oneLine = raw.replace(/\n+/g, " ").replace(/\s{2,}/g, " ").trim();
-        // 按 "数字. " 前缀拆分（lookahead 保留编号）
-        const segments = oneLine
-          .split(/(?=\d+\.\s)/)
-          .map((p) => p.trim())
-          .filter(Boolean);
-        // 如果拆分失败（无编号格式），回退到按换行分段
-        const result = segments.length > 1
-          ? segments
-          : raw.split(/\n+/).map((p) => p.trim()).filter(Boolean);
-        return result.map(stripMd).filter(Boolean);
-      })()
+    ? c.aiAnalysis.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
     : [];
 
   return (
@@ -462,9 +448,9 @@ export default function CaseDetail() {
             </DropdownMenu>
             {c.sourceUrl && (
               <Button asChild size="sm" className="gap-1.5">
-                <a href={c.sourceUrl} target="_blank" rel="noopener noreferrer">
+                <a href={alternate?.url ?? c.sourceUrl} target="_blank" rel="noopener noreferrer">
                   <ExternalLink className="w-3.5 h-3.5" />
-                  查看原文
+                  {alternate?.label ?? "查看原文"}
                 </a>
               </Button>
             )}
@@ -493,6 +479,7 @@ export default function CaseDetail() {
             )}
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-1.5">{c.title}</h1>
+          <OriginalWordDownload kind="cases" id={c.id} />
           {c.titleEn && (
             <p className="text-sm text-muted-foreground italic">{c.titleEn}</p>
           )}
@@ -543,11 +530,18 @@ export default function CaseDetail() {
                     </div>
                   </div>
                 )}
+                <div className="flex items-start gap-2">
+                  <Eye className="w-3.5 h-3.5 text-muted-foreground mt-0.5 shrink-0" />
+                  <div>
+                    <dt className="text-xs text-muted-foreground">浏览次数</dt>
+                    <dd className="text-sm font-medium">{(c.views ?? 0) + 1}</dd>
+                  </div>
+                </div>
                 {c.sourceUrl && (
                   <div className="flex items-start gap-2">
                     <ExternalLink className="w-3.5 h-3.5 text-muted-foreground mt-0.5 shrink-0" />
                     <div>
-                      <dt className="text-xs text-muted-foreground">原文链接</dt>
+                      <dt className="text-xs text-muted-foreground">{alternate ? "原登记链接（此前返回 404）" : "原文链接"}</dt>
                       <dd>
                         <a
                           href={c.sourceUrl}
@@ -584,6 +578,9 @@ export default function CaseDetail() {
               </>
             )}
 
+            {/* Related Files */}
+            <AttachmentsSection caseId={c.id} />
+            <Separator />
             {/* Citation */}
             <CitationBox
               c={c}
@@ -595,9 +592,6 @@ export default function CaseDetail() {
 
             {/* Related */}
             <RelatedCases caseId={c.id} topicId={c.topicId ?? ""} />
-            {/* Related Files — at the bottom of sidebar */}
-            <Separator />
-            <AttachmentsSection caseId={c.id} />
 
           </aside>
 
@@ -631,64 +625,26 @@ export default function CaseDetail() {
 
             {/* Full Text – always visible, most important */}
             <div className="pt-4">
-              <div className="flex items-center justify-between mb-5">
-                <h2 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground flex items-center gap-2">
-                  <FileText className="w-3.5 h-3.5" />
-                  原文正文
-                </h2>
-                {/* Show PDF download link if PDF is available */}
-                {(c as any).fullTextPdfUrl && (
-                  <a
-                    href={(c as any).fullTextPdfUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
-                  >
-                    <Download className="w-3 h-3" />
-                    下载 PDF
-                  </a>
-                )}
-              </div>
-
-              {/* PDF Reader: shown when fullTextPdfUrl exists */}
-              {(c as any).fullTextPdfUrl ? (
-                <div className="space-y-3">
-                  <div className="w-full rounded-lg overflow-hidden border border-border bg-muted/20">
-                    <iframe
-                      src={`${(c as any).fullTextPdfUrl}#toolbar=1&navpanes=1&scrollbar=1&view=FitH`}
-                      className="w-full"
-                      style={{ height: "800px", border: "none" }}
-                      title="原文 PDF 阅读器"
-                    />
-                  </div>
-                  {/* Fallback text if also has text content */}
-                  {fullTextParagraphs.length > 0 && (
-                    <details className="mt-4">
-                      <summary className="text-xs text-muted-foreground cursor-pointer hover:text-foreground transition-colors select-none py-2">
-                        查看文本版原文
-                      </summary>
-                      <div className="prose prose-sm max-w-none space-y-4 mt-3 pt-3 border-t border-border">
-                        {fullTextParagraphs.map((para, i) => (
-                          <p
-                            key={i}
-                            className="text-[15px] leading-[1.9] text-foreground/90 indent-[2em] first:indent-0"
-                          >
-                            {para}
-                          </p>
-                        ))}
-                      </div>
-                    </details>
-                  )}
-                </div>
-              ) : fullTextParagraphs.length > 0 ? (
+              <h2 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-5 flex items-center gap-2">
+                <FileText className="w-3.5 h-3.5" />
+                {c.reading?.label ?? "收录正文"}
+              </h2>
+              {c.reading.url && (
+                <p className="mb-4 text-sm"><a className="text-primary underline" target="_blank" rel="noopener noreferrer" href={c.reading.url}>
+                  核对官方原件（{c.reading.pages} 页）
+                </a></p>
+              )}
+              {c.fullTextPdfUrl && /^(?:https:\/\/|\/manus-storage\/)/i.test(c.fullTextPdfUrl) && (
+                <details className="mb-5">
+                  <summary className="cursor-pointer text-sm text-primary">预览 PDF 原文</summary>
+                  <a href={c.fullTextPdfUrl} target="_blank" rel="noopener noreferrer" className="my-2 inline-block text-sm text-primary">下载 PDF 原文</a>
+                  <iframe src={c.fullTextPdfUrl} loading="lazy" sandbox="" className="w-full min-h-[32rem] border border-border rounded" title="PDF 原文" />
+                </details>
+              )}
+              {fullTextParagraphs.length > 0 ? (
                 <div className="prose prose-sm max-w-none space-y-4">
                   {fullTextParagraphs.map((para, i) => (
-                    <p
-                      key={i}
-                      className="text-[15px] leading-[1.9] text-foreground/90 indent-[2em] first:indent-0"
-                    >
-                      {para}
-                    </p>
+                    <p key={i} className="text-[15px] leading-[1.9] text-foreground/90"><ArchiveParagraph text={para} /></p>
                   ))}
                 </div>
               ) : (
@@ -696,19 +652,17 @@ export default function CaseDetail() {
                   <FileText className="w-8 h-8 text-muted-foreground/40 mx-auto mb-3" />
                   <p className="text-sm text-muted-foreground mb-1">暂无原文正文内容</p>
                   <p className="text-xs text-muted-foreground/70">
-                    {c.sourceUrl
-                      ? "可在管理后台使用「重新抓取原文」功能自动填充，或手动编辑内容"
-                      : "请在编辑页面填写原文链接后，使用 AI 提取功能自动抓取"}
+                    已有的档案摘要和 Word 原件可在本页查阅。
                   </p>
                   {c.sourceUrl && (
                     <a
-                      href={c.sourceUrl}
+                      href={alternate?.url ?? c.sourceUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-3 text-xs text-primary hover:underline"
                     >
                       <ExternalLink className="w-3 h-3" />
-                      前往原文链接查看
+                      {alternate?.label ?? "前往原文链接查看"}
                     </a>
                   )}
                 </div>

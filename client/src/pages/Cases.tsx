@@ -8,7 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Separator } from "@/components/ui/separator";
 import { Drawer } from "vaul";
-import { Search as SearchIcon, X, ChevronLeft, ChevronRight, Filter, RotateCcw, LayoutGrid, List, PanelLeftClose, PanelLeftOpen, SlidersHorizontal, ArrowUpDown, ArrowUp, ArrowDown, Download, Loader2, CheckSquare, Square, CheckCheck } from "lucide-react";
+import { Search as SearchIcon, X, ChevronLeft, ChevronRight, Eye, Filter, RotateCcw, LayoutGrid, List, PanelLeftClose, PanelLeftOpen, SlidersHorizontal, ArrowUpDown, ArrowUp, ArrowDown, Download, Loader2, CheckSquare, Square, CheckCheck } from "lucide-react";
 import { Checkbox } from "@/components/ui/checkbox";
 import { cn, TYPE_BADGE_CLASS, TYPE_LABELS, truncate } from "@/lib/utils";
 
@@ -40,7 +40,7 @@ export default function Cases() {
   const [viewMode, setViewMode] = useState<"grid" | "list">("list");
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [sortBy, setSortBy] = useState<"date">("date");
+  const [sortBy, setSortBy] = useState<"date" | "views">("date");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
 
   // ── Batch select state ──
@@ -76,21 +76,19 @@ export default function Cases() {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const stats = statsRaw as any;
 
-  // For multi-select, we send the first selected value to the backend
-  // (backend supports single filter; multi-select handled client-side for UX)
   const { data, isLoading } = trpc.cases.list.useQuery({
     page,
     pageSize: PAGE_SIZE,
     keyword: keyword || undefined,
-    type: selectedTypes.length === 1 ? selectedTypes[0] : undefined,
-    topicId: selectedTopics.length === 1 ? selectedTopics[0] : undefined,
-    jurisdictionId: selectedJurisdictions.length === 1 ? selectedJurisdictions[0] : undefined,
+    types: selectedTypes as ("judicial" | "regulatory" | "legislation")[],
+    topicIds: selectedTopics,
+    jurisdictionIds: selectedJurisdictions,
     sortBy,
     sortDir,
   });
 
   // Toggle sort: same column → flip direction; different column → set new column with desc
-  const handleSort = (col: "date") => {
+  const handleSort = (col: "date" | "views") => {
     if (sortBy === col) {
       setSortDir((d) => (d === "desc" ? "asc" : "desc"));
     } else {
@@ -100,42 +98,44 @@ export default function Cases() {
     setPage(1);
   };
 
-  const SortIcon = ({ col }: { col: "date" }) => {
+  const SortIcon = ({ col }: { col: "date" | "views" }) => {
     if (sortBy !== col) return <ArrowUpDown className="w-3 h-3 opacity-40" />;
     return sortDir === "desc" ? <ArrowDown className="w-3 h-3" /> : <ArrowUp className="w-3 h-3" />;
   };
 
-  // Client-side multi-filter when multiple values selected
-  const filteredItems = data?.items.filter((c) => {
-    if (selectedTypes.length > 1 && !selectedTypes.includes(c.type)) return false;
-    if (selectedTopics.length > 1 && !selectedTopics.includes(c.topicId ?? "")) return false;
-    if (selectedJurisdictions.length > 1 && !selectedJurisdictions.includes(c.jurisdictionId ?? "")) return false;
-    return true;
-  }) ?? data?.items ?? [];
+  const filteredItems = data?.items ?? [];
 
   const totalPages = data ? Math.ceil(data.total / PAGE_SIZE) : 1;
 
-  const exportBatch = trpc.cases.exportBatchPdf.useMutation({
-    onSuccess: (data) => {
-      const bytes = Uint8Array.from(atob(data.base64), (ch) => ch.charCodeAt(0));
-      const blob = new Blob([bytes], { type: "application/zip" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = data.filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      // toast is imported via sonner in CaseDetail; import it here too
-      import("sonner").then(({ toast }) => toast.success(`已生成 ${selectedIds.size} 份 PDF，正在下载 ZIP`));
+  const utils = trpc.useUtils();
+  const [exportProgress, setExportProgress] = useState("");
+  const exportSelected = async () => {
+    const ids = Array.from(selectedIds);
+    if (!ids.length || exportProgress) return;
+    setExportProgress("准备中…");
+    try {
+      const { default: JSZip } = await import("jszip");
+      const zip = new JSZip();
+      for (const [index, id] of Array.from(ids.entries())) {
+        setExportProgress(`生成中 ${index + 1}/${ids.length}`);
+        const item = await utils.client.cases.exportPdf.mutate({ id });
+        zip.file(`${id}-${item.filename.replace(/[/\\]/g, "_")}`, item.base64, { base64: true });
+      }
+      const url = URL.createObjectURL(await zip.generateAsync({ type: "blob" }));
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "案例档案.zip";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 60_000);
       setSelectMode(false);
       setSelectedIds(new Set());
-    },
-    onError: (err) => {
-      import("sonner").then(({ toast }) => toast.error(`批量导出失败：${err.message}`));
-    },
-  });
+    } catch (error) {
+      const { toast } = await import("sonner");
+      toast.error(`批量导出失败：${error instanceof Error ? error.message : "请重试"}`);
+    } finally {
+      setExportProgress("");
+    }
+  };
 
   const handleSearch = () => {
     setKeyword(inputVal);
@@ -479,6 +479,13 @@ export default function Cases() {
                     >
                       日期{sortBy === "date" && (sortDir === "desc" ? "↓" : "↑")}
                     </button>
+                    <span className="opacity-30">|</span>
+                    <button
+                      className={cn("px-1.5 py-0.5 rounded hover:bg-muted transition-colors", sortBy === "views" && "text-foreground font-medium")}
+                      onClick={() => handleSort("views")}
+                    >
+                      热度{sortBy === "views" && (sortDir === "desc" ? "↓" : "↑")}
+                    </button>
                   </div>
                 )}
               {/* View toggle */}
@@ -636,6 +643,10 @@ export default function Cases() {
                                 </Badge>
                               )}
                             </div>
+                            <span className="text-xs text-muted-foreground flex items-center gap-1">
+                              <Eye className="w-3 h-3" />
+                              {c.views ?? 0}
+                            </span>
                           </div>
                         </CardContent>
                       </Card>
@@ -672,6 +683,10 @@ export default function Cases() {
                                     </Badge>
                                   )}
                                 </div>
+                                <span className="text-xs text-muted-foreground flex items-center gap-1">
+                                  <Eye className="w-3 h-3" />
+                                  {c.views ?? 0}
+                                </span>
                               </div>
                             </CardContent>
                           </Card>
@@ -694,6 +709,15 @@ export default function Cases() {
                     onClick={() => handleSort("date")}
                   >
                     日期 <SortIcon col="date" />
+                  </button>
+                  <button
+                    className={cn(
+                      "flex items-center gap-1 px-2 py-0.5 rounded hover:bg-muted transition-colors",
+                      sortBy === "views" && "text-foreground font-medium"
+                    )}
+                    onClick={() => handleSort("views")}
+                  >
+                    浏览量 <SortIcon col="views" />
                   </button>
                 </div>
                 {filteredItems.map((c) => {
@@ -742,6 +766,10 @@ export default function Cases() {
                             {truncate(c.abstract || c.aiSummary || "", 300)}
                           </p>
                         </div>
+                        <span className="text-xs text-muted-foreground flex items-center gap-1 shrink-0 mt-1">
+                          <Eye className="w-3 h-3" />
+                          {c.views ?? 0}
+                        </span>
                       </div>
                     </div>
                   );
@@ -814,11 +842,11 @@ export default function Cases() {
             <Button
               size="sm"
               className="gap-1.5 text-xs h-7"
-              disabled={selectedIds.size === 0 || exportBatch.isPending}
-              onClick={() => exportBatch.mutate({ ids: Array.from(selectedIds) })}
+              disabled={selectedIds.size === 0 || Boolean(exportProgress)}
+              onClick={exportSelected}
             >
-              {exportBatch.isPending ? (
-                <><Loader2 className="w-3 h-3 animate-spin" />生成中…</>
+              {Boolean(exportProgress) ? (
+                <><Loader2 className="w-3 h-3 animate-spin" />{exportProgress}</>
               ) : (
                 <><Download className="w-3 h-3" />导出 {selectedIds.size > 0 ? selectedIds.size : ""} 份 PDF</>
               )}

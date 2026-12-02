@@ -4,6 +4,7 @@ export { COOKIE_NAME, ONE_YEAR_MS } from "@shared/const";
 // Optional returnPath is encoded into state so the OAuth callback can redirect back.
 export const getLoginUrl = (returnPath?: string) => {
   const oauthPortalUrl = import.meta.env.VITE_OAUTH_PORTAL_URL;
+  if (!oauthPortalUrl) return "/admin/login";
   const appId = import.meta.env.VITE_APP_ID;
   const redirectUri = `${window.location.origin}/api/oauth/callback`;
   // Encode returnPath into state: base64(redirectUri|returnPath)

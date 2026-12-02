@@ -181,6 +181,9 @@ importers:
       jsdom:
         specifier: ^29.1.1
         version: 29.1.1
+      jszip:
+        specifier: 3.10.1
+        version: 3.10.1
       lucide-react:
         specifier: ^0.453.0
         version: 0.453.0(react@19.2.1)

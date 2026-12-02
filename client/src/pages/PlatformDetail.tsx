@@ -1,3 +1,4 @@
+import { OriginalWordDownload } from "@/components/OriginalWordDownload";
 import { useState } from "react";
 import { Streamdown } from "streamdown";
 import { useParams, Link } from "wouter";
@@ -24,6 +25,15 @@ import {
   LayoutGrid, Clock, FileText, Scale, Network, ChevronRight, Download, Loader2, ChevronDown
 } from "lucide-react";
 import { cn, TYPE_BADGE_CLASS, TYPE_LABELS } from "@/lib/utils";
+
+function publicRules(name: string, value: unknown): any[] {
+  const records = typeof value === "string" ? JSON.parse(value) : value;
+  if (!Array.isArray(records)) return [];
+  return records.map(r => name === "拼多多" && r.title === "拼多多隐私政策"
+    && r.url === "https://www.temu.com/privacy-policy.html" && r.date === "2023-01-26"
+    ? { ...r, url: "https://www.yangkeduo.com/pdd_privacy_policy.pdf", date: "2025-06-30", version: "V4.1.1" }
+    : r);
+}
 
 // ── Portrait item: label + value, separated by bottom border ──
 function PortraitItem({ label, value }: { label: string; value: string | string[] }) {
@@ -177,9 +187,7 @@ export default function PlatformDetail() {
     ? (typeof p.portrait === "string" ? JSON.parse(p.portrait) : p.portrait)
     : null;
 
-  const rules: any[] = p.rules
-    ? (typeof p.rules === "string" ? JSON.parse(p.rules) : p.rules)
-    : [];
+  const rules = publicRules(p.name, p.rules);
 
   const timeline: any[] = p.timeline
     ? (typeof p.timeline === "string" ? JSON.parse(p.timeline) : p.timeline)
@@ -450,6 +458,7 @@ export default function PlatformDetail() {
           </div>
           <div className="flex-1 min-w-0">
             <h1 className="text-xl md:text-2xl font-bold leading-tight mb-1">{p.name}</h1>
+            <OriginalWordDownload kind="platforms" id={p.id} />
             {p.company && (
               <p className="text-sm text-muted-foreground flex items-center gap-1.5 mb-2">
                 <Building2 className="w-3.5 h-3.5 shrink-0" />
